@@ -1,0 +1,90 @@
+/**Code added by Unnati on 13-10-2024
+*Reason-To have css for payment option page
+*/
+
+.pageFrame {
+  background-image: var(--page-background-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.pageContainer {
+  margin-left: var(--page-margin-left);
+  margin-right: var(--page-margin-right);
+  margin-top: var(--page-margin-top);
+  margin-bottom: var(--page-margin-bottom);
+  min-height: var(--page-min-height);
+  text-align: var(--page-content-subTitle-text-align);
+}
+
+.paymentContainer {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.heading {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.optionsContainer {
+  display: flex;
+
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.paymentOption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.paymentOption:hover {
+  transform: scale(1.05);
+}
+
+.paymentOption img {
+  width: 60px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.paymentOption span {
+  font-size: 16px;
+  color: #555;
+}
+
+.continueButton {
+  background-color:var(--button-color);
+  color: white;
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.continueButton:hover {
+  background-color: var(--button-color-hover);
+}
+/**End of code addition by Unnati on 13-10-2024
+*Reason-To have css for payment option page
+*/

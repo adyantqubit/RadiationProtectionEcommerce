@@ -1,0 +1,18 @@
+/**Code added by Unnati on 30-08-2024
+*Reason-To have css for navigation path
+*/
+
+.navigationPath {
+  margin-bottom: var(--bottom-margin-between-contents);
+  text-align: left;
+}
+.navigationLink {
+  font-size: var(--page-content-font-size);
+  text-decoration: none;
+}
+.navigationLinkText {
+  padding-right: 10px;
+}
+/*End of code addition by Unnati on 30-08-2024
+*Reason-To have css for navigation path
+*/

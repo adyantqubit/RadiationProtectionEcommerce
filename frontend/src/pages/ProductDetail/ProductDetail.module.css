@@ -1,0 +1,1617 @@
+/**Code added by Unnati on 23-06-2024
+*Reason-To have css for product detail page
+*/
+body {
+  background-color: #fff;
+  /* user-select: none; */
+}
+.pageFrame {
+  padding: 30px 0 30px;
+  min-height: 500px;
+  margin-left: 67.094px;
+  margin-right: 67.094px;
+}
+
+.pageContainer {
+  display: flex;
+  flex-direction: column;
+}
+.imageContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mySwiper {
+  width: 100%;
+  height: auto;
+}
+.previous {
+  order: 1;
+}
+.next {
+  order: 3;
+}
+.product {
+  display: flex;
+  justify-content: flex-end;
+  width: 80%;
+  margin: 0 auto;
+  margin-bottom: 50px;
+}
+.imageContainer {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  margin-right: 20px;
+  gap: 20px;
+  /* border: 1px solid #ccc; */
+  width: 585px;
+  height: 500px;
+}
+
+.subHeadingContainer h2 {
+  color: var(--product-title-font-color);
+  border-bottom: 1px solid var(--header-background-color-dark);
+  width: fit-content;
+}
+.largeImage {
+  display: block;
+  margin: 0 auto;
+  width: 400px;
+  /**
+  * Modified by - Ashish Dewangan on 20-12-2024
+  * Reason - To adust image
+  */
+  /* object-fit: contain; */
+  object-fit: cover;
+  height: 500px;
+  /**
+  * End of modification by - Ashish Dewangan on 20-12-2024
+  * Reason - To adust image
+  */
+  border: 1px solid var(--button-color);
+}
+
+.thumbnailContainer {
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.thumbnailImage {
+  width: 80px;
+  margin-bottom: 10px;
+  height: 80px;
+  border: 1px solid var(--button-color);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+/**Code added by Unnati on 17-10-2024
+*Reason-modified css
+*/
+.productOfferContainer {
+  display: flex;
+  height: 25px;
+  /* width: 52px; */
+  width: 55px;
+  left: 15px;
+  background-color: #cc0c39;
+  z-index: 2;
+  margin-bottom: 5px;
+}
+
+.productOfferPercentage {
+  /**Code modified by Unnati on 28-11-2024
+  *Reason-Modified color
+  */
+  /* color: var(--button-font-color); */
+  color: var(--offer-percentage-font-color);
+  /**End of code modification by Unnati on 28-11-2024
+  *Reason-Modified color
+  */
+  font-size: 12px;
+  padding: 5px;
+}
+/**End of code addition by Unnati on 17-10-2024
+*Reason-modified css
+*/
+
+.activeThumbnail {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(51, 51, 51, 0.5);
+}
+.productInfo {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+}
+
+.productName {
+  /* Changed by jhamman in 20-10-2024
+  Reason - added global css*/
+  /* font-size: var(--page-title-font-size); */
+  font-size: var(--product-title-font-size);
+  color: var(--product-title-font-color);
+  /* End of change by jhamman in 20-10-2024
+  Reason - added global css*/
+  margin-bottom: 10px;
+  word-wrap: break-word;
+}
+.BrandName,
+.CategoryName {
+  margin-bottom: 10px;
+}
+
+/* Added by jhamman on 20-10-2024
+Reason - We have to gave another design to just heading*/
+.categoryContainer {
+  display: flex;
+}
+
+.CategoryName {
+  font-size: var(--product-subtitle-font-size);
+  color: var(--product-subtitle-font-color);
+  font-weight: 600;
+}
+
+.CategoryType {
+  font-size: var(--product-subtitle-font-size);
+  color: var(--product-subtitle-font-color);
+}
+/* End of addition by jhamman on 20-10-2024
+Reason - We have to gave another design to just heading*/
+
+/**Code added by Unnati on 17-10-2024
+*Reason-Added css
+*/
+.productDetailContainer {
+  font-size: 12px;
+  display: flex;
+  /**
+   * Code changed by - Ashlekh on 28-11-2024
+   * Reason - To keep rating in center
+   */
+  /* justify-content: right; */
+  justify-content: center;
+  /**
+   * End of code - Ashlekh on 28-11-2024
+   * Reason - To keep rating in center
+   */
+}
+/**End of code addition by Unnati on 17-10-2024
+*Reason-Added css
+*/
+.productDescription {
+  /* Changed by jhamman in 20-10-2024
+  Reason - added global css*/
+  /* font-size: var(--page-description-font-size); */
+  font-size: var(--product-subtitle-font-size);
+  color: var(--product-subtitle-font-color);
+  /* End of change by jhamman in 20-10-2024
+  Reason - added global css*/
+
+  /**Code added by Unnati on 17-10-2024
+*Reason-modified css
+*/
+  margin-bottom: 5px;
+  /**End of code addition by Unnati on 17-10-2024
+*Reason-modified css
+*/  
+  word-wrap: break-word;
+  text-align: justify;
+}
+.borderDescription {
+  border-top: 1px solid #e5e5e5;
+}
+.description {
+  margin-top: 30px;
+  border-bottom: 1px solid #e5e5e5;
+  color: var(--product-title-font-color);
+  /**
+   * Added by - Ashlekh on 04-01-2025
+   * Reason - To add bottom margin
+   */
+  margin-bottom: var(--bottom-margin-between-contents);
+  /**
+   * End of code - Ashlekh on 04-01-2025
+   * Reason - To add bottom margin
+   */
+}
+.productPrice {
+  font-size: var(--page-price-font-size);
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: green;
+}
+
+.productOptions {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+.productColors {
+  display: flex;
+
+  margin-bottom: 10px;
+}
+.sizeMessage {
+  display: flex;
+}
+.availabilityMessage {
+  padding-left: 2%;
+  /**Code modified by Unnati on 30-10-2024
+   * Reason-Changed color and font size
+   */
+  color: var(--page-validation-font-color);
+  font-size: var(--page-validation-font-size);
+  /**End of code modification by Unnati on 30-10-2024
+   * Reason-Changed color and font size
+   */
+}
+.productSizes {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+.sizeBoxes {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.sizeBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 50px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.3s;
+  position: relative;
+  margin: 2px;
+}
+
+.sizeBox:hover {
+  background-color: #f0f0f0;
+}
+
+.selectedSizeBox {
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+}
+.unavailableSizeBox {
+  text-decoration: line-through;
+  color: #ccc;
+}
+.sizeOption,
+.colorOption {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.colorOption {
+  width: 40px;
+  height: 40px;
+}
+/**
+ * Added by - Ashlekh on 12-12-2024
+ * Reason - To highlight selected color
+ */
+.activeColorOption{
+  transform: scale(1.05);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 1);
+}
+/**
+ * End of code - Ashlekh on 12-12-2024
+ * Reason - To highlight selected color
+ */
+.addToCartButton {
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* .addToCartButton:hover {
+  background-color: var(--button-color-hover);
+  color: var(--button-font-color-hover);
+} */
+.title {
+  display: flex;
+
+  /* Commented by Jhamman on 06-10-2024
+  Reason - space between discounted price and mrp price is more*/
+  /* align-items: flex-start;
+  justify-content: space-between; */
+  align-items: flex-end;
+  /* End of commentation by Jhamman on 06-10-2024
+  Reason - space between discounted price and mrp price is more*/
+}
+.checkout {
+  color: #00bf67;
+}
+.icon {
+  font-size: 25px;
+  right: 10%;
+}
+.controls {
+  margin-top: 20px;
+}
+.sizeDropdown {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+}
+.addToCart {
+  display: flex;
+  gap: 10px;
+  /* align-items: baseline; */
+  align-items: center;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.quantityContainer {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+.quantity {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.quantityInput {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: fit-content;
+}
+
+.quantityButton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 25px;
+  height: 25px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  /* -webkit-user-select: none;
+  user-select: none; */
+  color: #333;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+
+  /* Added by Jhamman on 11-10-2024
+  Reason - In quantity button + and - sign Are rendered above so its not looks good*/
+  margin: 0px;
+  /*End of addition by Jhamman on 11-10-2024
+  Reason - In quantity button + and - sign Are rendered above so its not looks good*/
+}
+
+.quantityNumber {
+  text-align: center;
+  width: 30px;
+  height: 20px;
+  border: none;
+  outline: none;
+  margin: 0 5px;
+}
+
+.quantityButton:hover {
+  background-color: #ddd; /* Optional: Hover effect */
+}
+.formInputError {
+  color: red;
+  font-size: 14px;
+  margin-top: 0px;
+  margin-bottom: 10px;
+}
+.shippingDays {
+  padding-top: 10px;
+  display: flex;
+  gap: 5px;
+}
+/**End of code addition by Unnati on 23-06-2024
+*Reason-To have css for product detail page
+*/
+
+/* Added by Jhamman on 06-10-2024
+Reason - Added css for mrp price*/
+.cardPrice {
+  /* Modified by Jhamman on 07-10-2024
+  Reason - changed color of price to red*/
+  /* color: #0b3d91; */
+  color: "red";
+  /* End of modification by Jhamman on 07-10-2024
+  Reason - changed color of price to red*/
+  font-size: var(--page-mrp-price-font-size);
+  text-align: center;
+  font-weight: normal;
+  text-transform: uppercase;
+  display: flex;
+  margin-bottom: 10px;
+  margin-left: 5px;
+  padding: 7px;
+}
+
+/* Added by jhamman on 11-10-2024
+Reason - margin is added by <p> tag default so remove it*/
+.mrpPriceText {
+  margin: 0px;
+}
+/* End of addition by jhamman on 11-10-2024
+Reason - margin is added by <p> tag default so remove it*/
+/* End of addition by Jhamman on 06-10-2024
+Reason - Added css for mrp price*/
+
+/**
+ * Added by - Ashlekh on 05-10-2024
+ * Reason - For styling of size chart
+ */
+.sizeChartBox {
+  cursor: pointer;
+  font-size: 16px;
+  text-decoration: underline;
+  color: blue;
+  /* Addition by Om Shrivastava on 05-12-2024
+  Reason : Set the width  */
+  width: fit-content;
+  /* End of addition by Om Shrivastava on 05-12-2024
+  Reason : Set the width  */
+}
+.sizeChartImage {
+  width: 100%;
+}
+.similarProductSubHeading {
+  /* Modified by jhamman on 18-10-2024
+  Reason - remove border*/
+  /* padding-top: 2%; */
+  /* border-bottom: 1px solid #e5e5e5; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin: 20px 0;
+  /* End of modification by jhamman on 18-10-2024
+  Reason - remove border*/
+}
+
+/* Added by jhamman on 18-10-2024
+Reason - Added border before and after of heading*/
+.similarProductSubHeading::before,
+.similarProductSubHeading::after {
+  content: "";
+  flex: 1;
+  border-bottom: 2px solid #e3e3e3;
+  margin: 0 10px;
+}
+/*End of addition by jhamman on 18-10-2024
+Reason - Added border before and after of heading*/
+
+.swiperContainer {
+  display: flex;
+  padding-top: 2%;
+  /**
+   * Added by - Ashlekh on 01-01-2025
+   * Reason - To add margin
+   */
+  margin-bottom: var(--bottom-margin-between-contents);
+  /**
+   * End of code - Ashlekh on 01-01-2025
+   * Reason - To add margin
+   */
+}
+.similarProductSwiperContainer {
+  width: 100%;
+}
+.similarProductSubContainer {
+  /* width: 50%; */
+  text-decoration: none;
+  color: black;
+}
+.similarProductImage {
+  height: 35vh;
+  width: 100%;
+}
+/**
+ * End of code - Ashlekh on 05-10-2024
+ * Reason - For styling of size chart
+ */
+
+/**
+ * Added by - Ashlekh on 07-10-2024
+ * Reason - For styling of similar product
+ */
+.similarProductName {
+  font-size: 16px;
+}
+.similarProductDescription {
+  font-size: 16px;
+}
+/**
+ * End of code - Ashlekh on 07-10-2024
+ * Reason - For styling of similar product
+ */
+
+/* Added by Jhamman on 14-10-2024
+Reason - Added css for similer product*/
+.gridContainer {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.gridCard {
+  width: 100%;
+  background-color: white;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.6s ease, box-shadow 0.3s ease;
+}
+
+.imageAndOfferLogoContainer {
+  display: flex;
+  position: relative;
+}
+
+.offerContainer {
+  display: flex;
+  position: absolute;
+  height: 25px;
+  width: 52px;
+  left: 15px;
+  top: 10px;
+  background-color: #cc0c39;
+  z-index: 2;
+}
+
+.offerPercentage {
+  color: var(--button-font-color);
+  font-size: 11px;
+  padding: 5px;
+}
+
+.priceContainer {
+  display: flex;
+  /**
+   * Code changed by - Ashlekh on 28-11-2024
+   * Reason - To give gap between sales rate and mrp
+   */
+  /* justify-content: space-around; */
+  justify-content: center;
+  gap: 10px;
+  /**
+   * End of code - Ashlekh on 28-11-2024
+   * Reason - To give gap between sales rate and mrp
+   */
+}
+
+.similarProductDiscountedPriceText {
+  /**
+   * Code changed by - Ashlekh on 28-11-2024
+   * Reason - To change color of price
+   */
+  /* color: green; */
+  color: red;
+  /**
+   * End of code - Ashlekh on 28-11-2024
+   * Reason - To change color of price
+   */
+}
+
+.similerProductAddToCartButton {
+  /* display: none;
+  position: absolute;
+  width: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  position: relative; */
+    /* Commented by Om Shrivastava on 18-12-2024
+  Reason : Remnove this css, have to show button  */
+  /* display: none; */
+  /* End of commented by Om Shrivastava on 18-12-2024
+  Reason : Remnove this css, have to show button  */
+  position: absolute;
+  width: 100%;
+  /* Commented by Jhamman on 06-10-2024
+  Reason - button is overlapping in image*/
+  /* bottom: 10px; */
+  /* End of commentation by Jhamman on 06-10-2024
+  Reason - button is overlapping in image*/
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  position: relative;
+  /**
+   * Added by - Ashlekh on 28-11-2024
+   * Reason - To add font style
+   */
+   font-style: var(--page-font-family);
+   /**
+    * End of code - Ashlekh on 28-11-2024
+    * Reason - To add font style
+    */
+}
+.page {
+  margin-top: 5%;
+  margin-left: 3%;
+  margin-right: 3%;
+}
+.similerProductTitle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin: 20px 0;
+}
+
+.featuredContainer {
+  width: 100%;
+}
+
+.gridCard:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  /*Commented by jhamman on 24-10-2024
+  Reason - remove effect*/
+  /* transform: scaleY(1.1); */
+  /*End of commentation by jhamman on 24-10-2024
+  Reason - remove effect*/
+  transform-origin: top;
+}
+/* .gridCard:hover .similerProductAddToCartButton {
+  display: block;
+}
+.similerProductAddToCartButton:hover {
+  background-color: var(--button-color-hover);
+  color: var(--button-font-color-hover);
+} */
+.gridImage {
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: block;
+  background-color: #fff;
+  padding: 1px;
+  border: 1px solid #e5e5e5;
+  position: relative;
+  z-index: 1;
+}
+
+.gridContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+  /**
+   * Code changed by - Ashlekh on 23-11-2024
+   * Reason - To keep equal height of card (in all pages)
+   */
+  height: 80px;
+  /* height: 100px; */
+  /* height: 120px; */
+  /**
+   * End of code - Ashlekh on 23-11-2024
+   * To keep equal height of card (in all pages)
+   */
+  background-color: #fff;
+  text-align: center;
+  padding: 5px;
+  border: 1px solid #e5e5e5;
+  border-top: none;
+  position: relative;
+  top: 0;
+  transition: 0.4s;
+  -moz-transition: 0.4s;
+  -webkit-transition: 0.4s;
+}
+.brandName {
+  /* font-size: 14px; */
+  font-size: var(--card-title-font-size);
+  /* color: var(--page-subTitle-font-color); */
+  color: var(--card-title-font-color);
+  text-align: center;
+}
+.cardTitle {
+  /* font-size: 12px; */
+  font-size: var(--card-subtitle-font-size);
+  /* color: #666; */
+  color: var(--card-subtitle-font-color);
+  margin: 3px 0;
+  text-align: center;
+  font-weight: normal;
+}
+
+.similerProductCardPrice {
+  color: #666;
+  font-size: var(--card-price-font-size);
+  margin: 5px 0;
+  text-align: center;
+  font-weight: normal;
+  text-transform: uppercase;
+  display: flex;
+  font-weight: var(--card-price-font-weight);
+}
+
+/*End of addition  by Jhamman on 14-10-2024
+Reason - Added css for similer product*/
+
+/**
+ * Added by - Ashlekh on 30-10-2024
+ * Reason - To style wishlist button
+ */
+.addToWishList {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  padding-top: 1.3%;
+}
+
+.addToWishListButton {
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.addToWishListButton:hover {
+  background-color: var(--button-color-hover);
+  color: var(--button-font-color-hover);
+}
+/**
+  * End of code - Ashlekh on 30-10-2024
+  * Reason - To style wishlist button
+  */
+/* Addition by Om Shrivastava on 18-11-2024
+Reason : Add css for popup  */
+.popupOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.popupContent {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+  width: 100%;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.closeButton {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 20px;
+  border: none;
+  background: none;
+}
+
+.popupContent h6 {
+  margin-bottom: 14px;
+  font-size: 20px;
+  color: #333;
+}
+
+.checkboxGroup {
+  display: flex;
+  flex-direction: column;
+  /* gap: 10px; */
+  margin-bottom: 8px;
+}
+
+.checkboxGroup label {
+  font-size: 16px;
+  color: #333;
+}
+
+.commentBox {
+  margin-bottom: 8px;
+  margin-top: 8px;
+}
+
+.commentInput {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+  font-family: "Arial", sans-serif;
+  resize: none;
+}
+
+.commentInput::placeholder {
+  color: #888;
+  font-family: "Arial", sans-serif;
+  font-size: 14px;
+}
+
+.submitButton {
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+/* End of addition by Om Shrivastava on 18-11-2024
+Reason : Add css for popup  */
+
+/**
+ * Added by - Ashlekh on 20-11-2024
+ * Reason - To style wishList
+ */
+.wishListIconContainer{
+  display: flex;
+  justify-content: start;
+}
+.wishListIcon1{
+  cursor: pointer;
+  color: red;
+  font-size: 30px;
+}
+.wishListIcon2{
+  cursor: pointer;
+  color: grey;
+  font-size: 30px;
+}
+/**
+ * End of code - Ashlekh on 20-11-2024
+ * Reason - To style wishlist
+ */
+ /**
+  * Added by - Ashlekh on 12-12-2024
+  * Reason - To apply css in custom modal (used to display size chart)
+  */
+ .sizeChartOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.sizeChartModal {
+  background: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  max-width: 95%;
+  max-height: 95%;
+  overflow: auto;
+  position: relative;
+}
+
+.sizeChartImage {
+  width: 100%;
+  height: auto;
+}
+
+.closeButton {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 24px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: black;
+}
+/**
+ * End of code - Ashlekh on 12-12-2024
+ * Reason - To apply css in custom modal (used to display size chart)
+ */
+ .addToCartPhoneView{
+  display: none;
+ }
+ /**
+  * Added by - Ashlekh on 31-12-2024
+  * Reason - To apply css in rating
+  */
+ .reviewSubContainer{
+  display: flex;
+ }
+ .reviewButtonContainer{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+ }
+ .reviewButton{
+  background-color: var(--review-background-color);
+  border-radius: 5px;
+  padding: 5px 10px;
+  font-size: var(--button-font-size);
+ }
+ .modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.modalContainer {
+  background-color: #fff;
+  padding: 20px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh;
+  border-radius: 8px;
+  position: relative;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+  overflow-y: auto;
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ratingHeading{
+  padding-bottom: 10px;
+}
+.rowContainer {
+  display: flex;
+  padding-top: 10px;
+  flex-direction: column;
+}
+.fieldName {
+  display: flex;
+  align-items: center;
+  font-size: small;
+  color: #686868;
+  font-weight: 600;
+}
+.mandatory {
+  color: #ff2d37;
+}
+.inputShipping {
+  font-family: var(--page-font-family);
+  height: 35px;
+  font-size: 13px;
+  border: 1px solid #ddd;
+  line-height: 1.66;
+  background-color: #fff;
+  border-radius: 3px;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  outline: none;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+.formInputError {
+  font-size: var(--page-content-font-size);
+  color: #ff2d37;
+}
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}
+.shippingSubmitButton {
+  display: block;
+  padding: 10px;
+  margin-top: 10px;
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  border: none;
+  cursor: pointer;
+}
+ /**
+  * End of code - Ashlekh on 31-12-2024
+  * Reason - To apply css in rating
+  */
+/**
+ * Added by - Ashlekh on 02-01-2025
+ * Reason - To add css
+ */
+.feedBackEmail{
+  filter: blur(0.5px);
+  background-color: #f5f5f5;
+}
+.averageRatingContainer{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.averageRating{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  background-color: var(--review-background-color);
+  color: white;
+  min-width: 50px;
+  padding-left: 5px;
+  padding-right: 5px;
+  height: 60px;
+  border-radius: 10px;
+}
+.averageRatingText{
+  padding-top: 5px;
+  font-size: var(--page-content-font-size);
+}
+.name{
+  padding-top: 1%;
+  margin-bottom: 0.5%;
+  font-size: var(--page-content-font-size);
+}
+/**Code added by Unnati on 23-01-2025
+*Reason-Added width
+*/
+.modalProductName{
+  width: 90%;
+}
+/**End of code addition by Unnati on 23-01-2025
+*Reason-Added width
+*/
+.content{
+  padding-top: 0.5%;
+  font-size: var(--page-content-font-size);
+  word-wrap: break-word;
+}
+.horizontalLine{
+  background-color: #e5e5e5;
+  margin-bottom: 5px;
+}
+/**
+ * End of code - Ashlekh on 02-01-2025
+ * Reason - To add css
+ */
+
+/**
+ * Added by - Ashlekh on 04-01-2025
+ * Reason - To add css
+ */
+.reviewTitle{
+  /* font-size: var(--page-subTitle-font-size); */
+}
+/**
+ * End of code - Ashlekh on 04-01-2025 
+ * Reason - To add css
+ */
+/**Code added by Unnati on 06-01-2025
+ *Reason-Adde available message
+ */
+ .availabilityMessage{
+  color: red;
+ }
+ .productModalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.productModalContent {
+  background-color: #fff;
+  padding: 20px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh;
+  border-radius: 8px;
+  position: relative;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+  overflow-y: auto;
+}
+
+.closeButton {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+  transition: color 0.2s ease;
+}
+
+.closeButton:hover {
+  color: #ff0000;
+}
+
+.productDetails {
+  margin: 20px 0;
+}
+
+.productDetails h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.productDetails p {
+  font-size: 16px;
+  color: #555;
+}
+.activeColorOption{
+  transform: scale(1.05);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 1);
+}
+.sizeBoxes {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.sizeBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 50px;
+  /* padding: 8px; */
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.3s;
+  position: relative;
+  /* margin: 2px; */
+}
+
+.sizeBox:hover {
+  background-color: #f0f0f0;
+}
+
+.selectedSizeBox {
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+}
+.unavailableSizeBox {
+  text-decoration: line-through;
+  color: #ccc;
+}
+
+.sizeOption,
+.colorOption {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+.productColors {
+  display: flex;
+  margin-bottom: 10px;
+}
+.colorOption {
+  width: 30px;
+  height: 30px;
+}
+.productPrice {
+  font-size: var(--page-price-font-size);
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: green;
+}
+.cardPrice {
+  /* Modified by Jhamman on 07-10-2024
+  Reason - changed color of price to red*/
+  /* color: #0b3d91; */
+  color: "red";
+  /* End of modification by Jhamman on 07-10-2024
+  Reason - changed color of price to red*/
+  font-size: var(--page-mrp-price-font-size);
+  text-align: center;
+  font-weight: normal;
+  text-transform: uppercase;
+  display: flex;
+  margin-bottom: 10px;
+  margin-left: 5px;
+  padding: 7px;
+}
+
+.mrpPriceText {
+  margin: 0px;
+}
+.productOfferContainer {
+  display: flex;
+  height: 25px;
+  width: 55px;
+  left: 15px;
+  background-color: #cc0c39;
+  z-index: 2;
+  /**Code added by Unnati on 22-01-2025
+  *Reason-Added margin bottom
+  */
+  /* margin-bottom: 5px; */
+  margin-bottom: 10px;
+   /*End of code addition by Unnati on 22-01-2025
+  *Reason-Added margin bottom
+  */
+}
+
+.productOfferPercentage {
+  color: var(--offer-percentage-font-color);
+  font-size: 12px;
+  padding: 5px;
+}
+.quantityContainer {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+.quantity {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.quantityInput {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: fit-content;
+}
+
+.quantityButton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 25px;
+  height: 25px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  /* -webkit-user-select: none;
+  user-select: none; */
+  color: #333;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+
+  /* Added by Jhamman on 11-10-2024
+  Reason - In quantity button + and - sign Are rendered above so its not looks good*/
+  margin: 0px;
+  /*End of addition by Jhamman on 11-10-2024
+  Reason - In quantity button + and - sign Are rendered above so its not looks good*/
+}
+
+.quantityNumber {
+  text-align: center;
+  width: 30px;
+  height: 20px;
+  border: none;
+  outline: none;
+  margin: 0 5px;
+}
+
+.quantityButton:hover {
+  background-color: #ddd; /* Optional: Hover effect */
+}
+.formInputError {
+  color: red;
+  font-size: 14px;
+  margin-top: 0px;
+  margin-bottom: 10px;
+}
+.saleRate{
+
+    display: flex;
+  
+    /* Commented by Jhamman on 06-10-2024
+    Reason - space between discounted price and mrp price is more*/
+    /* align-items: flex-start;
+    justify-content: space-between; */
+    align-items: flex-end;
+    /* End of commentation by Jhamman on 06-10-2024
+    Reason - space between discounted price and mrp price is more*/
+
+}
+.checkboxGroup{
+  display: flex;
+  flex-direction: column;
+
+}
+.reason {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.textArea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+ /**End of code addition by Unnati on 06-01-2025
+ *Reason-Adde available message
+ */
+ 
+/**
+ * Added by - Ashlekh on 05-01-2025
+ * Reason - To add css for review
+ */
+ .productRatingContainer{
+  /* width: 20%; */
+  width: 25%;
+}
+.fiveStarRating{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1%;
+}
+.fourStarRating{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1%;
+}
+.threeStarRating{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1%;
+}
+.twoStarRating{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1%;
+}
+.oneStarRating{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.starRatingCount{
+  font-size: 12px;
+}
+.ratingBarContainer {
+  width: 60%;
+  height: 6px;
+  background-color: #e0e0e0;
+  border-radius: 3px;
+}
+
+.ratingBar {
+  height: 100%;
+  background-color: var(--review-background-color);
+  border-radius: 3px;
+}
+.starRatingCountText{
+  font-size: var(--page-content-font-size);
+}
+/**
+ * End of code - Ashlekh on 05-01-2025
+ * Reason - To add css for review
+ */
+
+ /**
+  * Added by - Ashlekh on 12-01-2025
+  * Reason - To add css for email text
+  */
+.emailText{
+  padding-top: 0.5%;
+  font-size: var(--page-content-font-size);
+  font-weight: 500;
+}
+/**
+ * End of code - Ashlekh on 12-01-2025
+ * Reason - To add css for email text
+ */
+ /**
+  * Added by - Ashlekh on 18-01-2025
+  * Reason - To add css in Add to Cart button
+  */
+.addToCartButtonPopup{
+  margin-left: 5px;
+}
+  /**
+   * End of code - Ashlekh on 18-01-2025
+   * Reason - To add css in Add to Cart button
+   */
+/**
+ * Added by - Ashlekh on 27-11-2024
+ * Reason - To apply css in mobile view
+ */
+@media screen and (max-width: 720px) {
+  .pageFrame{
+    margin-left: var(--page-margin-left);
+    margin-right: var(--page-margin-right);
+    padding: 0px 0px 0px 0px;
+    margin-top: var(--page-margin-top);
+  }
+  .product{
+    display: flex;
+    flex-direction: column;
+  }
+  .productInfo{
+    width: 100%;
+  }
+  .imageContainer{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  .thumbnailContainer{
+    display: flex;
+    flex-direction: row;
+  }
+  .thumbnailImage{
+    width: 70px;
+    height: 70px;
+  }
+  .sizeBoxes{
+    gap: 1px;
+  }
+  /* Modification and addition by Om Shrivastava on 18-12-2024
+  Reason : Add css for add to cart and wishlist button*/
+  /* .addToCart{
+    display: flex;
+    justify-content: center;
+    flex-direction: row-reverse;
+  } */
+  
+  .addToCart{
+    display: none;
+  }
+  .addToCartPhoneView{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    gap: 8px;
+    align-items: center;
+   }
+  .quantityContainer{
+    justify-content: space-between;
+  }
+  
+   /* End of Modification and addition by Om Shrivastava on 18-12-2024
+  Reason : Add css for add to cart and wishlist button */
+
+  /**
+   * Added by - Ashlekh on 02-01-2025
+   * Reason - To handle rating in mobile view
+   */
+   .averageRating{
+    font-size: 26px;
+    color: white;
+    min-width: 40px;
+    height: 45px;
+  }
+  /**
+   * End of code - Ashlekh on 02-01-2025
+   * Reason - To handle rating in mobile view
+   */
+  
+   /**
+    * Added by - Ashlekh on 05-01-2025
+    * Reason - To handle rating in mobile view
+    */
+   .reviewButtonContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+   }
+   .productRatingContainer{
+    width: 75%;
+   }
+   /**
+    * End of code - Ashlekh on 05-01-2025
+    * Reason - To handle rating in mobile view
+    */
+
+    /**
+     * Added by - Ashlekh on 12-01-2025
+     * Reason - To add css for email text
+     */
+    .emailText{
+      padding-top: 2%;
+      font-size: var(--page-content-font-size);
+      }
+    /**
+     * End of code - Ashlekh on 12-01-2025
+     * Reason - To add css for email text
+     */
+     /**
+      * Added by - Ashlekh on 20-01-2025
+      * Reason - To add border in mobile view
+      */
+     .mySwiper{
+      border: 1px solid var(--button-color);
+     }
+     .largeImage{
+      border: none;
+     }
+     /**
+      * End of code - Ashlekh on 20-01-2025
+      * Reason - To add border in mobile view
+      */
+    .sizeBox{
+      min-width: 48px;
+    }
+    /**
+     * Added by - Ashlekh on 23-01-2025
+     * Reason - To decrease size Add to Cart button
+     */
+    .addToCartButton{
+      padding: 7px 15px;
+    }
+    /**
+    * End of code - Ashlekh on 23-01-2025
+    * Reason - To decrease size of Add to Cart button
+    */
+}
+/**
+ * End of code - Ashlekh on 27-11-2024
+ * Reason - To apply css in mobile view
+ */

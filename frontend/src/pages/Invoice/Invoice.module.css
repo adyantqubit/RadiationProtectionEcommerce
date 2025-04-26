@@ -1,0 +1,249 @@
+.invoiceContainer {
+  width: 100%;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-size: 12px;
+  font-family: var(--page-font-family);
+}
+
+header.invoiceHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* margin-bottom: 20px; */
+  border-bottom: 2px solid var(--header-background-color-dark);
+  /* padding-bottom: 10px; */
+}
+
+.logo img {
+  max-width: 160px;
+  max-height: 100px;
+}
+
+.invoiceTitle h1 {
+  margin: 0;
+  font-size: var(--page-title-font-size);
+  font-weight: bold;
+}
+
+.invoiceDetails {
+  text-align: left;
+}
+
+.invoiceDetails div {
+  margin-bottom: 5px;
+}
+
+.To {
+  text-align: right;
+  width: 30%;
+  white-space: normal;
+}
+.addressDetails {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.addressDetails h2 {
+  margin: 0 0 3px;
+  font-size: var(--page-subTitle-font-size);
+  display: inline-block;
+}
+.from,
+.billTo,
+.shipTo {
+  padding-top: 3px;
+}
+.fromDetails,
+.billToDetails,
+.shipToDetails {
+  line-height: 1.4;
+  word-wrap: break-word;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.invoiceTable table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 10px;
+}
+
+.invoiceTable th,
+.invoiceTable td {
+  border: 1px solid #ddd;
+  padding: 6px;
+  /**Code added by Unnati on 16-10-2024
+   Reason-Modified css
+   */
+  text-align: center;
+   /*End of code addition by Unnati on 16-10-2024
+   Reason-Modified css
+   */
+}
+.invoiceTable .rate,.invoiceTable .subtotal{
+  border: 1px solid #ddd;
+  padding: 6px;
+  /* Modification and addition by Om Shrivastava on 04-12-2024
+  Reason : Show the text in center */
+  /* text-align: right; */
+  text-align: center;
+
+  /* End of modification and addition by Om Shrivastava on 04-12-2024
+  Reason : Show the text in center */
+}
+.invoiceTable .quantity,
+.invoiceTable .size {
+  border: 1px solid #ddd;
+  padding: 6px;
+  text-align: center;
+}
+.invoiceTable th {
+  background-color: #ddd;
+  color: black;
+  font-weight: bold;
+}
+
+.invoiceTable td {
+  background-color: #f9f9f9;
+}
+
+.paymentInstructions {
+  margin-bottom: 20px;
+  width: 35%;
+  float: left;
+}
+
+.paymentInstructions h3 {
+  margin: 0 0 10px;
+  font-size: var(--page-subTitle-font-size);
+
+  /* Commented by jhamman on 19-10-2024
+  Reason - removed border from bottom*/
+  /* border-bottom: 2px solid #0056b3; */
+  /* End of commentation by jhamman on 19-10-2024
+  Reason - removed border from bottom*/
+
+  display: inline-block;
+}
+
+.invoiceSummary {
+  width: 22%;
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+.summaryDetails p {
+  margin: 0 0 5px;
+}
+
+.summaryDetails h2 {
+  margin: 10px 0 0;
+  font-size: var(--page-subTitle-font-size);
+  color: var(--header-background-color-dark);
+}
+
+.notes {
+  border-top: 2px solid var(--header-background-color-dark);
+  /* Commented by jhamman on 19-10-2024
+  Reason - removed padding*/
+  /* padding-top: 10px; */
+  /* End of commentation by jhamman on 19-10-2024
+  Reason - removed padding*/
+  /**
+   * Added by - Ashlekh on 24-10-2024
+   * Reason - To display Notes and its message in one line
+   */
+   gap: 1%;
+  display: flex;
+  flex-direction: row;
+  /**
+   * End of code - Ashlekh on 24-10-2024
+   * Reason - To display Notes and its message in one line
+   */
+}
+
+.notes h3 {
+  margin: 0 0 10px;
+  font-size: var(--page-subTitle-font-size);
+  border-bottom: 2px solid var(--header-background-color-dark);
+  display: inline-block;
+}
+
+.notes p {
+  margin: 0;
+}
+
+.section3 {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+.field {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+.label {
+  text-align: left;
+}
+.value {
+  float: right;
+}
+.buttonsContainer {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  padding: 10px;
+}
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+  padding-top: 10px;
+}
+.printButton {
+  border-radius: 2px;
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  padding: 10px;
+  border: none;
+  /* width: 10%; */
+}
+.productName{
+  word-wrap: break-word;
+}
+/* Addition by Om Shrivastava on 13-12-2024
+Reason : Add css  */
+@media (max-width : 520px){
+.invoiceTable{
+  overflow: scroll;
+}
+/* .invoiceContainer{
+  overflow: scroll;
+} */
+ .section3{
+  /* width: 90%; */
+  width: 99%;
+ }
+ .paymentInstructions{
+  width: 62%;
+ }
+ /**
+  * Added by - Ashlekh on 23-01-2025
+  * Reason - To increase width of invoice summary in mobile view
+  */
+ .invoiceSummary{
+  width: 36%;
+ }
+ /**
+  * End of code - Ashlekh on 23-01-2025
+  * Reason - To increase width of invoice summary in mobile view
+  */
+}
+/* End of addition by Om Shrivastava on 13-12-2024
+Reason : Add css  */

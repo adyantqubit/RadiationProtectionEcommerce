@@ -1,0 +1,746 @@
+/**Code added by Unnati on 03-08-2024
+*Reason-To have css for order details page
+*/
+.coloredBackground {
+  background-image: var(--page-background-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  overflow: hidden;
+  background-color: #f8f9fa;
+  padding: 20px;
+}
+.formContainer {
+  margin: 0 auto;
+  max-width: 800px;
+  padding: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+.errorMessage{
+  color: red;
+  font-size: 14px;
+  margin-top: 0px;
+}
+/**Code added by Unnati on 18-11-2024
+*Reason-Added modal css
+*/
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+
+.cancelModal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  width: 400px;
+  max-width: 90%;
+}
+
+.exchangeModal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  width: 500px;
+  max-width: 100%;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  width: 500px;
+  max-width: 100%;
+  overflow-y: auto;
+  max-height: 500px;
+
+}
+.checkboxGroup{
+  display: flex;
+  flex-direction: column;
+
+}/* OrderDetailStyle.css */
+.quantityInput {
+  width: 50px;
+  padding: 5px;
+  text-align: center;
+  font-size: var(--page-content-font-size);
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.text{
+  font-size: var(--page-content-font-size);
+}
+.commentBox{
+  width: 100%;
+}
+.commentInput{
+  width: 70%;
+  height: 80px;
+}
+/**
+ * Added by - Ashlekh on 12-12-2024
+ * Reason - To highlight selected color
+ */
+ .activeColorOption{
+  transform: scale(1.05);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 1);
+}
+/**
+ * End of code - Ashlekh on 12-12-2024
+ * Reason - To highlight selected color
+ */
+.enterQuantity {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+}
+
+.modalTitle {
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* .reasonList {
+  margin-bottom: 20px;
+} */
+
+.reason {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.textArea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+/**
+* Added by - Ashish Dewangan on 24-11-2024
+* Reason - to apply some styling in image container
+*/
+.itemImagesContainer {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+/**
+* End of addition by - Ashish Dewangan on 24-11-2024
+* Reason - to apply some styling in image container
+*/
+
+/**
+* Added by - Ashish Dewangan on 24-11-2024
+* Reason - to apply some styling for text input
+*/
+.textInputBox {
+  padding: 0.5em;
+  border-radius: 4px;
+  width: 250px;
+  border : 1px solid gray;
+  font-size: var(--page-content-font-size);
+  margin-right: 20px;
+}
+.textInputBox::placeholder {
+  font-size: var(--page-content-font-size);
+}
+/**
+* End of addition by - Ashish Dewangan on 24-11-2024
+* Reason - to apply some styling for text input
+*/
+
+.buttonContainer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.submitButton,
+.cancelModalButton {
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.cancelModalButton {
+  background-color: var(--button-color);
+}
+
+.submitButton:hover {
+  background-color: var(--button-color-hover);
+}
+
+.cancelModalButton:hover {
+  background-color:var(--button-color-hover);
+}
+/**End of code addition by Unnati on 18-11-2024
+*Reason-Added modal css
+*/
+/**Code commented by Unnati on 03-08-2024
+*Reason- This code is not in use
+*/
+/* .card {
+  width: 34%;
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.orderDetailsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.orderItem {
+  display: flex;
+  border-bottom: 1px solid #ccc;
+  padding: 10px 0;
+}
+
+.orderItemImage img {
+  max-width: 100px;
+  margin-right: 10px;
+}
+
+.orderItemInfo {
+  flex: 1;
+}
+
+.orderItemInfo p {
+  margin: 0;
+  padding: 2px 0;
+} */
+/*End of code comment by Unnati on 03-08-2024
+*Reason- This code is not in use
+*/
+/* .coloredBackground {
+  background: linear-gradient(135deg, #f9fafc, #e9ecef);
+  background-attachment: fixed;
+  padding: 20px;
+  overflow: hidden;
+} */
+
+/* Form Container */
+.formContainer {
+  margin: 0 auto;
+  max-width: 800px;
+  padding: 25px;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  /* transition: transform 0.3s ease; */
+}
+/* .formContainer:hover {
+  transform: translateY(-5px);
+} */
+
+.pageTitle {
+  text-align: center;
+  /**Code modified by Unnati on 28-11-2024
+  *Reason-Modified color
+  */
+  /* color: var(--button-color); */
+  color: var(--page-content-font-color);
+  /**End of code additon by Unnati on 28-11-2024
+  *Reason-Modified color
+  */
+  /**
+   * Code changed by - Ashlekh on 14-01-2025
+   * Reason - To reduce bottom margin
+   */
+  /* margin-bottom: 25px; */
+  margin-bottom: 10px;
+  /**
+   * End of code - Ashlekh on 14-01-2025
+   * Reason - To reduce bottom margin
+   */
+  /* font-size: 30px; */
+  font-size: var(--page-title-font-size);
+  font-weight: 600;
+}
+
+.orderInfo {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 12px;
+  gap: 15px;
+}
+.orderIdContainer,
+.orderDateContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.orderIdLabel,
+.orderDateLabel {
+  /* font-size: 18px; */
+  font-size: var(--page-subTitle-font-size);
+  color: var(--page-subTitle-font-color);
+  font-weight: var(--page-subTitle-font-weight);
+  /* color: #555; */
+}
+
+.orderId,
+.orderDate {
+  /* font-size: 16px; */
+  font-size: var(--page-content-font-size);
+  font-weight: bold;
+   /**Code modified by Unnati on 28-11-2024
+  *Reason-Modified color
+  */
+  /* color: var(--button-color); */
+  color: var(--page-content-font-color);
+  /**End of code additon by Unnati on 28-11-2024
+  *Reason-Modified color
+  */
+}
+
+/* Order Cards */
+.orderDetailsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+/**Code added by Unnati on 08-12-2024
+*Reason-Added customisation 
+*/
+.customisation{
+  font-size: var(--page-content-font-size);
+  color: var(--page-content-font-color);
+}
+/**End of code addition by Unnati on 08-12-2024
+*Reason-Added customisation 
+*/
+.orderCard {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  background: #f8f9fc;
+}
+
+/* .orderCard:hover { */
+/* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); */
+/* transform: translateY(-5px); */
+/* }/ */
+.status{
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+.statusSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.date {
+  color: #999;
+  font-size: 14px;
+}
+
+/* Product Section */
+.productSection {
+  display: flex;
+  /* margin-bottom: 10px; */
+}
+
+.productImage {
+  width: 90px;
+  height: 90px;
+
+  /* Modified by jhamman on 26-10-2024
+  Reason - Image is cutting from top*/
+  /* object-fit: cover; */
+  object-fit: contain;
+  /* End of modification by jhamman on 26-10-2024
+  Reason - Image is cutting from top*/
+  border-radius: 8px;
+  margin-right: 18px;
+  border: 1px solid #e0e0e0;
+}
+
+.productInfo {
+  flex: 1;
+}
+
+.productTitle {
+  margin: 0;
+  /* font-size: 20px; */
+  font-size: var(--page-content-title-font-size);
+  font-weight: var(--page-content-title-font-weight);
+  color: var(--page-content-title-font-color);
+  /* font-weight: 600; */
+  /* color: #333; */
+  word-wrap: break-word;
+}
+
+.productDescription,
+.productSize {
+  /* color: #666; */
+  color: var(--page-content-font-color);
+  /* font-size: 15px; */
+  font-size: var(--page-content-font-size);
+}
+/**Code added by Unnati on 08-11-2024
+*Reason-Added css for itemCancelled
+*/
+.itemCancelled {
+  color: red;
+  font-size: var(--page-content-font-size);
+}
+/**End of code addition by Unnati on 08-11-2024
+*Reason-Added css for itemCancelled
+*/
+.notAvailableMessage {
+  font-size: var(--page-content-font-size);
+  color: red;
+  font-weight: 700;
+}
+/* Action Section */
+.actionSection {
+  border-top: 1px solid #ddd;
+  padding-top: 12px;
+  font-size: 15px;
+  color: #777;
+}
+
+.exchangeInfo {
+  color: #ff5a5f;
+  font-weight: 500;
+}
+
+/* Order Summary */
+.orderSummary {
+  border-top: 2px solid #e0e0e0;
+  padding-top: 20px;
+  margin-top: 30px;
+}
+
+.summaryTitle {
+  /* font-size: 22px; */
+  font-size: var(--page-subTitle-font-size);
+  color: var(--page-subTitle-font-color);
+  font-weight: var(--page-subTitle-font-weight);
+  /* font-weight: bold; */
+  margin-bottom: 20px;
+  /* color: #333; */
+}
+
+.summaryItem {
+  display: flex;
+  justify-content: space-between;
+  /* margin-bottom: 12px; */
+  font-size: var(--page-content-font-size);
+  font-weight: var(--page-content-font-weight);
+  color: var(--page-content-font-color);
+}
+
+.summaryLabel {
+  /* font-size: 16px; */
+  /* color: #333; */
+}
+
+.summaryValue {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+.summaryTotal {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  /* font-size: 22px; */
+  font-size: var(--page-subTitle-font-size);
+  font-weight: var(--page-subTitle-font-weight);
+  /* font-weight: 700; */
+  color: var(--page-subTitle-font-color);
+}
+
+.totalLabel {
+  /* color: #333; */
+}
+
+.totalValue {
+  color: #28a745;
+  font-weight: bold;
+}
+
+/* Button Styles */
+.invoiceButton {
+  /* padding: 12px 18px; */
+  padding: 6px 12px;
+  background-color: var(--button-color);
+  /**Code modified by Unnati on 28-11-2024
+  *Reason-Modified color
+  */
+  /* color: white; */
+  color: var(--button-font-color);
+   /**End of code modification by Unnati on 28-11-2024
+  *Reason-Modified color
+  */
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  /* transition: background-color 0.3s ease; */
+  /* font-size: 16px; */
+  font-size: var(--button-font-size);
+}
+/**Code added by Unnati on 06-11-2024
+*Reason-Added css 
+*/
+.cancelButton {
+  padding: 5px;
+  background-color: var(--button-color);
+  /**Code modified by Unnati on 28-11-2024
+  *Reason-Modified color
+  */
+  /* color: white; */
+  color: var(--button-font-color);
+   /**End of code modification by Unnati on 28-11-2024
+  *Reason-Modified color
+  */
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: var(--button-font-size);
+}
+.cancelled {
+  color: red;
+}
+/**
+* Added by - Ashish Dewangan on 25-11-2024
+* Reason - added text color for different status
+*/
+.orangeStatus{
+  color: #e77c2f;
+}
+.redStatus{
+  color: #ec4134;
+}
+.greenStatus{
+  color: #2f972f;
+}
+/**
+* End of addition by - Ashish Dewangan on 25-11-2024
+* Reason - added text color for different status
+*/
+.reason{
+  font-size: var(--page-content-font-size);
+  display: flex;
+  flex-direction: row;
+  /**Code added by Unnati on 18-11-2024
+  *Reason-Added css
+  */
+  gap: 6px;
+   /**End of code addition by Unnati on 18-11-2024
+  *Reason-Added css
+  */
+}
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+.cancellationReason{
+  font-size: var(--page-content-font-size);
+}
+/**End of code addition by Unnati on 06-11-2024
+*Reason-Added css 
+*/
+.invoiceButton:hover {
+  background-color: var(--button-color-hover);
+  color: var(--button-font-color-hover);
+}
+
+/**
+ * Added by - Ashlekh on 25-10-2024
+ * Reason - To style tracking id & link
+ */
+.trackingIdContainer {
+  font-size: var(--page-subTitle-font-size);
+  display: flex;
+  padding-top: 1%;
+  column-gap: 5px;
+}
+.trackingLinkContainer {
+  font-size: var(--page-subTitle-font-size);
+  display: flex;
+  padding-top: 1%;
+  column-gap: 5px;
+}
+.navigationLink {
+  text-decoration: underline;
+  color: black;
+}
+.productSizes {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+.sizeBoxes {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.sizeBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 50px;
+  /* padding: 8px; */
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.3s;
+  position: relative;
+  /* margin: 2px; */
+}
+
+.sizeBox:hover {
+  background-color: #f0f0f0;
+}
+
+.selectedSizeBox {
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+}
+.unavailableSizeBox {
+  text-decoration: line-through;
+  color: #ccc;
+}
+.sizeOption,
+.colorOption {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.colorOption {
+  width: 30px;
+  height: 30px;
+}
+.productColors {
+  display: flex;
+
+  margin-bottom: 10px;
+}
+/**
+ * End of code - Ashlekh on 25-10-2024
+ * Reason - To style tracking id & link
+ */
+.grandTotal{
+  text-align: right ;
+  font-size: var(--page-content-font-size);
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+.radioInput{
+  display: flex;
+      margin-right: 10px;
+      gap: 5px;
+      text-align: center;
+      font-size: var(--page-content-font-size);
+      align-items: center;
+}
+.columnTitle{
+  margin-right: 4px;
+}
+.popupContent{
+  margin-bottom: 8px;
+}
+/**
+ * Added by - Ashlekh on 14-01-2025
+ * Reason - To keep payment status container in centre
+ */
+.paymentStatusContainer{
+  padding-right: 4.5%;
+}
+/**
+ * End of code - Ashlekh on 14-01-2025
+ * Reason - To keep payment status container in centre
+ */
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+  .orderInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 12px;
+  }
+
+  .statusSection {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .summaryTitle {
+    text-align: center;
+  }
+
+  .orderSummary {
+    padding: 20px;
+  }
+  /**
+   * Added by - Ashlekh on 14-01-2025
+   * Reason - To keep payment status container in centre
+   */
+  .paymentStatusContainer{
+    padding-right: 0%;
+  }
+  /**
+   * End of code - Ashlekh on 14-01-2025
+   * Reason - To keep payment status container in centre
+   */
+}
+/**End of code addition by Unnati on 03-08-2024
+*Reason-To have css for order details page
+*/

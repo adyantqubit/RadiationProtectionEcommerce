@@ -1,0 +1,89 @@
+/**Code added by Unnati on 10-06-2024
+*Reason -To have css for terms anad condition page
+*/
+/**Code commented by Unnati on 18-10-2024
+*Reason-This code is not in use
+*/
+/* .pageFrame {
+  background-image: var(--page-background-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  overflow: hidden;
+  background-color: #FFFFE0;
+}
+
+.coloredBackground {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.pageContainer {
+  margin-left: var(--page-margin-left);
+  margin-right: var(--page-margin-right);
+  margin-top: var(--page-margin-top);
+  margin-bottom: var(--page-margin-bottom);
+  min-height: var(--page-min-height);
+  text-align: left;
+  padding-top: var(--page-padding-top);
+} */
+/**End of code comment by Unnati on 18-10-2024
+*Reason-This code is not in use
+*/
+/**Code added by Unnati on 18-10-2024
+*Reason-Added css
+*/
+.pageHeading {
+  margin-bottom: 15px;
+  color: var(--page-content-title-font-color);
+  font-size: var(--page-heading-font-size);
+  text-align: var(--page-heading-text-align);
+}
+.pageFrame {
+  background-image: var(--page-background-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  overflow: hidden;
+  background-color: #ffffff;
+  font-family: var(--page-font-family);
+}
+.pageContainer {
+  margin-left: var(--page-margin-left);
+  margin-right: var(--page-margin-right);
+  margin-top: var(--page-margin-top);
+  margin-bottom: var(--page-margin-bottom);
+  min-height: var(--page-min-height);
+  text-align: var(--page-content-subTitle-text-align);
+  color: var(--page-content-subTitle-font-color);
+  font-size: var(--page-content-subTitle-font-size);
+}
+/**End of code addition by Unnati on 18-10-2024
+*Reason-Added css
+*/
+.heading {
+  text-align: center;
+}
+@media (max-width: 576px) {
+  .pageContainer {
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 10vh;
+    margin-bottom: 3vh;
+    min-height: var(--page-min-height);
+    text-align: justify;
+    padding-top: var(--page-padding-top);
+  }
+
+  .subHeading {
+    font-size: large;
+    padding-top: 10px;
+    text-align: center;
+  }
+}
+/**End of code addition by Unnati on 10-06-2024
+*Reason -To have css for terms anad condition page
+*/

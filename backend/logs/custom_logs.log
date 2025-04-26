@@ -1,0 +1,97 @@
+ERROR 2025-04-14 11:24:30,148 views 190 Token is invalid or expired
+ERROR 2025-04-14 13:06:14,052 views 6626 QuerySet indices must be integers or slices, not str.
+ERROR 2025-04-14 13:08:21,944 views 6628 'User' object has no attribute 'name'
+ERROR 2025-04-14 13:35:22,866 views 199 Token is invalid or expired
+ERROR 2025-04-16 12:51:30,074 views 198 Token is invalid or expired
+ERROR 2025-04-16 17:28:07,605 views 198 Token is invalid or expired
+ERROR 2025-04-16 18:02:08,360 views 6862 'Settings' object has no attribute 'CASHFREE_ENVIRONMENT'
+ERROR 2025-04-17 11:29:55,829 views 198 Token is invalid or expired
+ERROR 2025-04-18 13:41:22,490 views 204 Token is invalid or expired
+ERROR 2025-04-18 15:42:25,684 views 204 Token is invalid or expired
+ERROR 2025-04-19 16:00:34,326 views 204 Token is invalid or expired
+INFO 2025-04-20 15:14:45,030 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 15:16:22,414 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 15:18:05,539 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 15:21:06,888 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 15:25:48,407 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 15:25:52,727 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 15:26:01,669 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 15:26:49,980 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 15:27:24,675 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 15:28:33,946 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 15:29:31,108 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 15:30:20,988 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 15:35:09,446 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 15:42:16,792 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 15:42:31,709 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 16:43:42,981 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 17:08:05,279 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 17:10:05,393 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 17:13:58,477 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 17:15:30,871 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 17:16:25,036 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 17:18:08,897 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 17:19:11,263 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 17:19:14,843 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 17:23:46,346 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 17:24:17,618 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 17:27:38,975 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-20 17:27:42,007 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 13:29:55,853 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 14:24:59,862 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 14:36:42,341 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 14:38:20,313 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 14:41:08,852 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 14:41:27,059 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 14:43:47,094 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 14:43:53,769 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 14:44:03,296 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 14:45:17,816 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 14:46:41,429 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 14:47:13,889 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 14:49:26,918 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 14:50:57,001 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 14:51:43,658 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+ERROR 2025-04-21 14:53:15,942 views 6871 float expected at most 1 argument, got 2
+INFO 2025-04-21 14:53:23,525 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+ERROR 2025-04-21 14:53:28,716 views 6871 float expected at most 1 argument, got 2
+INFO 2025-04-21 14:54:22,712 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+ERROR 2025-04-21 14:54:35,450 views 6871 float expected at most 1 argument, got 2
+INFO 2025-04-21 14:55:17,551 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 14:55:23,701 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 14:56:46,498 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+ERROR 2025-04-21 14:57:55,452 views 6871 float expected at most 1 argument, got 2
+INFO 2025-04-21 15:00:12,028 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 15:00:21,595 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 15:07:07,851 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 15:08:04,702 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 15:08:13,548 views 2065 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 15:12:24,812 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 15:15:50,628 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 15:18:00,771 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 15:18:27,699 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 15:28:43,755 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 15:29:08,589 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 15:43:08,006 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 15:43:32,272 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 15:46:46,961 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 15:47:10,023 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 15:55:25,806 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:03:59,973 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:07:25,683 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:07:44,542 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:09:54,310 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:13:17,368 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:13:44,779 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:13:49,242 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:14:29,247 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:22:17,825 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:22:47,933 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:26:46,507 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:26:53,774 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:33:58,368 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:34:20,959 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:35:34,851 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:36:19,220 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:36:41,261 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.
+INFO 2025-04-21 16:37:22,558 views 2064 Category subcat1 (ID: 4) is inactive. Skipping its subcategories.

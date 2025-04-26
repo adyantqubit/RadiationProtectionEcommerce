@@ -1,0 +1,43 @@
+.headerBottom {
+  /* padding: 4rem; */
+  height: 2rem;
+  background: transparent;
+  /* background: rgb(28,89,47);
+background: linear-gradient(49deg, rgba(28,89,47,1) 21%, rgba(19,42,26,1) 62%); */
+/* background: rgb(28,89,47);
+background: radial-gradient(circle, rgba(28,89,47,1) 0%, rgba(19,42,26,1) 73%); */
+  /* background: rgb(28,89,47);
+background: radial-gradient(circle, rgba(28,89,47,1) 27%, rgba(43,54,43,1) 100%); */
+  display: flex;
+  justify-content: center;
+}
+
+.navContainer {
+  height: 100%;
+  width: 95%;
+  display: flex;
+  align-items: center;
+
+  & .listContainer {
+    margin-bottom: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    text-transform: uppercase;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(1rem,5vw,5rem);
+    font-size: 0.85rem;
+    font-weight: 500;
+
+    & .listItems > a {
+      color: black;
+
+      &:hover {
+        color: black;
+        opacity: 0.7;
+      }
+    }
+  }
+}

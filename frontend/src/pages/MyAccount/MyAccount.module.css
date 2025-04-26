@@ -1,0 +1,625 @@
+/**Code added by Unnati on 02-08-2024
+*Reason-To have css for my account page
+*/
+.pageHeading {
+  /**Code added by Unnati on 18-10-2024
+  *Reason-Added font size
+  */
+  /* font-size: var(--page-heading-font-size); */
+  /*End of code addition by Unnati on 18-10-2024
+  *Reason-Added font size
+  */
+  font-size: var(--page-title-font-size);
+  display: flex;
+}
+.pageFrame {
+  background-image: var(--page-background-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+.pageContainer {
+  margin-left: var(--page-margin-left);
+  margin-right: var(--page-margin-right);
+  margin-top: var(--page-margin-top);
+  margin-bottom: var(--page-margin-bottom);
+  min-height: var(--page-min-height);
+  /**Code added by Unnati on 18-10-2024
+  *Reason-commented font size
+  */
+  /* text-align: var(--page-content-subTitle-text-align); */
+  /* font-size: var(--page-content-font-size); */
+  /**End of code addition by Unnati on 18-10-2024
+  *Reason-commented font size
+  */
+}
+
+.myAccount {
+  display: flex;
+}
+
+.sidebar {
+  /**Code added by Unnati on 18-10-2024
+  *Reason-Added color and font-size
+  */
+  color: var(--page-content-title-font-color);
+  font-size: var(--page-subTitle-font-size);
+  /**End of code addition by Unnati on 18-10-2024
+  *Reason-Added color and font-size
+  */
+  width: 200px;
+  border-right: 1px solid #ccc;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 15px;
+  cursor: pointer;
+}
+
+.sidebar li.active {
+  background-color: #f4f4f4;
+  border-left: 4px solid var(--header-background-color-dark);
+}
+
+.content {
+  padding: 15px;
+  width: 100%;
+  background: #fbf6f6;
+  /**Code added by Unnati on 17-10-2024
+  *Reason-Added background image
+  */
+  /* background-image: url(../../../public/bgaccount.jpg); */
+  background-image: url(../../assets/Group.png);
+  background-position: center;
+  background-size: cover;
+  /*End of code addition by Unnati on 17-10-2024
+  *Reason-Added background image
+  */
+  /* Added by jhamman on 13-10-2024
+  Reason - To enhance design of my account*/
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* End of addition by jhamman on 13-10-2024
+  Reason - To enhance design of my account*/
+}
+.title {
+  font-size: var(--page-content-title-font-size);
+  padding-top: 15px;
+  padding-bottom: 15px;
+  color: var(--page-content-font-color);
+}
+.subtitle {
+  font-size: var(--page-content-font-size);
+  color: var(--page-content-subTitle-font-color);
+  padding: 5px;
+  margin-bottom: 0px;
+}
+/**Code added by Unnati on 18-10-2024
+*Reason-Added css
+*/
+.value {
+  font-size: var(--page-content-font-size);
+}
+/**End of code addition by Unnati on 18-10-2024
+*Reason-Added css
+*/
+.row {
+  display: flex;
+  align-items: center;
+}
+.Edit {
+  margin-top: 5px;
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: var(--button-font-size);
+}
+/**Code added by Unnati on 28-11-2024
+*Reason-Added edit button css
+*/
+.Edit:hover {
+  background-color: var(--button-color-hover);
+  color: var(--button-font-color-hover);
+}
+/**End of code addition by Unnati on 28-11-2024
+*Reason-Added edit button css
+*/
+.Address {
+  display: flex;
+}
+
+.addresses {
+  display: flex;
+  width: 60%;
+  justify-content: space-between;
+}
+.card {
+  background-color: #fff;
+  /* Commented by Om Shrivastava on 13-12-2024
+  Reason : Remove the card width  */
+  /* width: 450px; */
+  /* End of commented by Om Shrivastava on 13-12-2024
+  Reason : Remove the card width  */
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  /**Code added by Unnati on 18-10-2024
+  *Reason-commented background image
+  */
+  /* background-image: url("../../../public/bgfor.jpeg"); */
+  /**End of code addition by Unnati on 18-10-2024
+  *Reason-commented background image
+  */
+}
+.mainHeading {
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+}
+.AddressBook {
+  padding: 20px;
+}
+
+.addressList {
+  list-style: none;
+  padding: 0;
+}
+
+.addressItem {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.addressDetails {
+  margin-bottom: 10px;
+}
+
+.primaryTag {
+  color: green;
+  font-weight: bold;
+}
+
+.addressActions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* .editButton, .deleteButton {
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.editButton {
+  background-color: #f0f0f0;
+}
+
+.deleteButton {
+  background-color: #ff4d4d;
+  color: white;
+} */
+
+.addressBook {
+  padding: 20px;
+}
+
+.addressListContainer {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.addressList {
+  list-style: none;
+  padding: 0;
+}
+
+.addressItem {
+  display: flex;
+  /**
+   * Added by - Ashlekh on 17-12-2024
+   * Reason - To keep validation message below address
+   */
+  flex-direction: column;
+  /**
+   * End of code - Ashlekh on 17-12-2024
+   * Reason - To keep validation message below address
+   */
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  background-color: #fff;
+}
+
+.addressItem.even {
+  background-color: #f9f9f9;
+}
+
+.addressItem.odd {
+  background-color: #f1f1f1;
+}
+
+/* Align the content horizontally */
+.addressContent {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  font-size: var(--page-subTitle-font-size);
+  gap: 40px;
+}
+
+/* Left side: Address details */
+.addressInfo {
+  flex: 1;
+}
+
+.name {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* Right side: Action buttons */
+.addressActions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.primaryTag {
+  color: green;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+.primaryRadio {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: var(--page-subTitle-font-size);
+  font-family: var(--page-font-family);
+}
+
+/* .editButton, .deleteButton {
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.editButton {
+  background-color: #f0f0f0;
+} */
+
+/* .deleteButton {
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+}
+.deleteButton:hover{
+  background-color: var(--button-color-hover);
+  color: var(--button-font-color-hover);
+} */
+/* Ensure the radio button and action buttons align to the right */
+.addressActions {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+.rowContainer {
+  display: flex;
+  padding-top: 10px;
+  flex-direction: column;
+}
+.fieldName {
+  display: flex;
+  align-items: center;
+  font-size: small;
+  color: #686868;
+  font-weight: 600;
+}
+.inputShipping
+   /* select  */ {
+  font-family: var(--page-font-family);
+  height: 35px;
+  font-size: 13px;
+  border: 1px solid #ddd;
+  line-height: 1.66;
+  background-color: #fff;
+  border-radius: 3px;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  outline: none;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+.mandatory {
+  color: #ff2d37;
+}
+.formInputError {
+  font-size: var(--page-content-font-size);
+  color: #ff2d37;
+}
+/* Modal Overlay */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Added by jhamman on 24-10-2024
+  Reason - Edit address model is hide under Header*/
+  z-index: 1000;
+  /* End of addition by jhamman on 24-10-2024
+  Reason - Edit address model is hide under Header*/
+}
+
+.modalContent {
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+  text-align: center;
+}
+/**Code added by Unnati on 13-10-2024
+*Reason-Added css for modal content
+*/
+.modalContent button {
+  margin: 5px;
+}
+
+.modalOverlay .modalContent .buttonYesOrNo {
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  border: none;
+  padding: 5px;
+}
+.modalOverlay .modalContent .buttonYesOrNo:hover {
+  background-color: var(--button-color-hover);
+  color: var(--button-font-color-hover);
+}
+.buttonYesOrNo {
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  border: none;
+  padding: 5px;
+}
+.buttonYesOrNo:hover {
+  background-color: var(--button-color-hover);
+  color: var(--button-font-color-hover);
+}
+/**End of code addition by Unnati on 13-10-2024
+*Reason-Added css for modal content
+*/
+
+.modalContainer {
+  background-color: #fff;
+  padding: 20px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh; /* Limit height to 90% of viewport height */
+  border-radius: 8px;
+  position: relative;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+  overflow-y: auto; /* Enable vertical scroll if content exceeds max-height */
+}
+
+/* Modal Header */
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.rowContainer {
+  display: flex;
+  padding-top: 10px;
+  flex-direction: column;
+}
+.fieldName {
+  display: flex;
+  align-items: center;
+  font-size: small;
+  color: #686868;
+  font-weight: 600;
+}
+.mandatory {
+  color: #ff2d37;
+}
+.formInputError {
+  font-size: 13px;
+  color: #ff2d37;
+}
+/* Close Button */
+.closeButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}
+.shippingSubmitButton {
+  display: block;
+
+  padding: 10px;
+  margin-top: 10px;
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  border: none;
+  cursor: pointer;
+}
+/**End of code addition by Unnati on 02-08-2024
+*Reason-To have css for my account page
+*/
+
+/* Addition bby Om Shrivastava on 13-12-2024
+  Reason : Add css for myAccount form  */
+.container {
+  /* width: 50% */
+  width: 60%;
+  max-height: 500px;
+  overflow-y: auto;
+}
+/* End of addition bby Om Shrivastava on 1
+/* Addition by Om Shrivastava on 12-12-2024
+Reason : Add css properties in phone view */
+/**
+ * Added by - Ashlekh on 17-12-2024
+ * Reason - To style address validation message
+ */
+.addressValidationMessageContainer {
+  color: var(--page-validation-font-color);
+  font-size: var(--page-validation-font-size);
+}
+/**
+ * End of code - Ashlekh on 17-12-2024
+ * Reason - To style address validation message
+ */
+
+/**
+  * Added by - Ashlekh on 30-12-2024
+  * Reason - To apply style in Add Shipping Address button
+  */
+.shippingAddressButtonContainer {
+  display: flex;
+  justify-content: end;
+}
+.addIcon {
+  font-size: 12px;
+  cursor: pointer;
+}
+.shippingAddressButton {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px;
+  background-color: #589723;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+/**
+   * End of code - Ashlekh on 30-12-2024
+   * Reason - To apply style in Add Shipping Address button
+   */
+/* Addition bby Om Shrivastava on 07-01-2025
+  Reason : Add css for myAccount form  */
+@media (max-width: 950px) {
+  .container {
+    width: 70%;
+  }
+}
+/* End of addition bby Om Shrivastava on 07-01-2025
+  Reason : Add css for myAccount form  */
+@media (max-width: 850px) {
+  .myAccount {
+    display: flex;
+    flex-direction: column;
+  }
+  .sidebar ul {
+    display: flex;
+    width: 50vw;
+  }
+
+  /* Addition by Om Shrivastava on 07-01-2025
+  Reason : Remove the border */
+  .sidebar {
+    border: unset;
+  }
+  /* End of addition by Om Shrivastava on 07-01-2025
+  Reason : Remove the border */
+}
+@media (max-width: 750px) {
+  .sidebar ul {
+    display: flex;
+    width: 50vw;
+  }
+}
+@media (max-width: 650px) {
+  .sidebar ul {
+    display: flex;
+    width: 60vw;
+  }
+}
+@media (max-width: 550px) {
+  .sidebar ul {
+    display: flex;
+    width: 70vw;
+  }
+  /* Addition bby Om Shrivastava on 13-12-2024
+  Reason : Add css for myAccount form  */
+  .container {
+    width: 100%;
+  }
+
+  /* End of addition bby Om Shrivastava on 13-12-2024
+  Reason : Add css for myAccount form  */
+}
+@media (max-width: 450px) {
+  .sidebar ul {
+    display: flex;
+    /* Modification and addition by Om Shrivastava on 07-01-2025
+    Reason : Change the width  */
+    /* width: 80vw; */
+    width: 90vw;
+    /* End of modification and addition by Om Shrivastava on 07-01-2025
+    Reason : Change the width  */
+  }
+  /* Addition bby Om Shrivastava on 13-12-2024
+  Reason : Add css for myAccount form  */
+  .container {
+    width: 100%;
+  }
+  /* End of addition bby Om Shrivastava on 13-12-2024
+  Reason : Add css for myAccount form  */
+}
+@media (max-width: 340px) {
+  .sidebar ul {
+    display: flex;
+    width: 80vw;
+  }
+  /* Addition by Om Shrivastava on 07-01-2025
+  Reason : Add css  */
+  .content {
+    padding: 0px;
+    padding-top: 15px;
+  }
+  .pageContainer {
+    margin: unset;
+  }
+  .mainHeading {
+    margin: unset;
+  }
+
+  /* End of Addition by Om Shrivastava on 07-01-2025
+  Reason : Add css  */
+}
+@media (max-width: 300px) {
+}
+/* End of addition by Om Shrivastava on 12-12-2024
+Reason : Add css properties in phone view */

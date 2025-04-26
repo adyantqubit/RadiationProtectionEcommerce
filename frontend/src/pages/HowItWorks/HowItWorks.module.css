@@ -1,0 +1,166 @@
+/* Code added by Sai */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  /* border: 2px solid red; */
+}
+.pageFrame {
+  background-image: var(--page-background-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.pageContainer {
+  /* margin-left: var(--page-margin-left);
+  margin-right: var(--page-margin-right);
+  margin-top: var(--page-margin-top);
+  margin-bottom: var(--page-margin-bottom); */
+  min-height: var(--page-min-height);
+  text-align: var(--page-content-subTitle-text-align);
+  color: var(--page-content-subTitle-font-color);
+  font-size: var(--page-content-subTitle-font-size);
+}
+
+.pageHeading {
+  margin-left: var(--page-margin-left);
+  margin-right: var(--page-margin-right);
+  margin-top: var(--page-margin-top);
+  margin-bottom: var(--page-margin-bottom);
+}
+
+.title {
+  color: var(--page-content-title-font-color);
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.pageHeading {
+  margin-bottom: 15px;
+  color: var(--page-content-title-font-color);
+  font-size: var(--page-heading-font-size);
+  /**Code added by Unnati on 03-10-2024
+  *Reason-Added text align
+  */
+  text-align: var(--page-heading-text-align);
+  /*End of code addition by Unnati on 03-10-2024
+  *Reason-Added text align
+  */
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  /* box-shadow: #ccc5c5 1px 1px 10px 1px ; */
+}
+
+.innerContainer {
+  max-width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.container:nth-child(even) .innerContainer {
+  /* background-color: black; */
+  flex-direction: row-reverse;
+  padding-right: 5rem;
+  color: black;
+}
+
+.container:nth-child(odd) .innerContainer {
+  /* background-color: black; */
+  padding-left: 5rem;
+  color: black;
+}
+
+.wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.description {
+  max-width: 60%;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.5;
+  /* align-items: center; */
+  justify-content: center;
+  /* flex-flow: row wrap; */
+  text-align: justify;
+}
+
+.fwdImage {
+  max-width: 30%;
+  /* max-height: 60vh; */
+}
+
+.bgImage {
+  width: 100%;
+  background-repeat: no-repeat;
+  /* background-size: cover; */
+  /* height: 100%; */
+  z-index: -1;
+}
+
+@media (max-width: 1200px) {
+  .description {
+    padding: 2em 0;
+  }
+
+  .fwdImage {
+    max-width: 40%;
+  }
+
+  .innerContainer {
+    gap: 2em;
+  }
+
+  .container:nth-child(even) .innerContainer {
+    /* background-color: black; */
+    /* flex-direction: row-reverse; */
+    padding-right: 2rem;
+    /* color: black; */
+  }
+
+  .container:nth-child(odd) .innerContainer {
+    /* background-color: black; */
+    padding-left: 2rem;
+    /* color: black; */
+  }
+}
+
+@media (max-width: 700px) {
+  .description {
+    padding: 2em 0;
+    max-width: 100%;
+  }
+
+  .fwdImage {
+    max-width: 100%;
+  }
+
+  .innerContainer {
+    flex-direction: column;
+    gap: 2em;
+    padding: 2em;
+  }
+  .container:nth-child(even) .innerContainer {
+    /* background-color: black; */
+    flex-direction: column;
+    padding-right: 2rem;
+    /* color: black; */
+  }
+
+  .container:nth-child(odd) .innerContainer {
+    /* background-color: black; */
+    padding-left: 2rem;
+    /* color: black; */
+  }
+}
+
+/* End of code addition by Sai */

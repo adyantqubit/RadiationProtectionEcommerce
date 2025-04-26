@@ -1,0 +1,135 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  /* border: 2px solid red; */
+}
+.pageFrame {
+  background-image: var(--page-background-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.pageContainer {
+  /* margin-left: var(--page-margin-left);
+  margin-right: var(--page-margin-right);
+  margin-top: var(--page-margin-top);
+  margin-bottom: var(--page-margin-bottom); */
+  min-height: var(--page-min-height);
+  text-align: var(--page-content-subTitle-text-align);
+  color: var(--page-content-subTitle-font-color);
+  font-size: var(--page-content-subTitle-font-size);
+}
+
+.pageHeading,
+.wrapper,
+.container {
+  margin-left: var(--page-margin-left);
+  margin-right: var(--page-margin-right);
+  margin-top: var(--page-margin-top);
+  margin-bottom: var(--page-margin-bottom);
+}
+
+.title {
+  color: var(--page-content-title-font-color);
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.pageHeading {
+  margin-bottom: 15px;
+  color: var(--page-content-title-font-color);
+  font-size: var(--page-heading-font-size);
+  /**Code added by Unnati on 03-10-2024
+  *Reason-Added text align
+  */
+  text-align: var(--page-heading-text-align);
+  /*End of code addition by Unnati on 03-10-2024
+  *Reason-Added text align
+  */
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  gap: 3rem;
+  /* box-shadow: #ccc5c5 1px 1px 10px 1px ; */
+}
+
+.innerContainer {
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 2rem;
+}
+
+.wrapper {
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: space-evenly;
+  margin-top: 0;
+}
+
+
+
+.description {
+  max-width: 80%;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.5;
+  /* align-items: center; */
+  justify-content: center;
+  /* flex-flow: row wrap; */
+  text-align: justify;
+}
+
+.fwdImage {
+  max-width: 50%;
+  /* max-height: 60vh; */
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  text-decoration: underline;
+  gap: 0.5rem;
+}
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    gap: 1em;
+  }
+
+  .innerContainer {
+    max-width: 100%;
+    text-align: center !important;
+    gap: 1em;
+  }
+
+  .descContainer {
+    display: flex;
+    justify-content: center;
+  }
+
+  .link {
+    justify-content: center;
+  }
+
+  .description,
+  .fwdImage {
+    max-width: 90%;
+  }
+
+  .wrapper {
+    margin: 1em;
+  }
+}

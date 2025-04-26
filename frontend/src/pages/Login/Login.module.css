@@ -1,0 +1,354 @@
+/**code added by Unnati on 24-06-2024
+*Reason-To have css page for login page
+*/
+.pageFrame {
+  background-image: var(--page-background-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.coloredBackground {
+  background-color: #ffffff;
+}
+
+.pageContainer {
+  margin-left: var(--page-margin-left);
+  margin-right: var(--page-margin-right);
+  margin-top: var(--page-margin-top);
+  margin-bottom: var(--page-margin-bottom);
+  min-height: var(--page-min-height);
+  text-align: var(--page-content-subTitle-text-align);
+}
+/**Code added by Unnati on 08-08-2024
+*Reason-Added login container css
+*/
+.loginContainer {
+  height: 100%;
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+/**End of code addition by Unnati on 08-08-2024
+*Reason-Added login container css
+*/
+
+/* Added by jhamman on 18-10-2024
+Reason - center align to headin g*/
+.loginTitle{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* End of addition by jhamman on 18-10-2024
+Reason - center align to headin g*/
+
+.imageContainer {
+  width: 50%;
+  position: relative;
+}
+
+.formContainer h1 {
+  text-align: center;
+  padding-bottom: 30px;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+}
+
+.imageContainer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--button-color);
+  opacity: 0.8;
+  z-index: 2;
+}
+
+.formContainer {
+  width: 100%;
+  border: 1px solid #e5e5e5;
+  padding: 25px;
+  background-color: var(--form-color);
+}
+/**Code added by Unnati on 08-08-2024
+*Reason-Added subtitle color,create account button css
+*/
+.subTitleColor {
+  color: var(--page-content-subTitle-font-color);
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 5px;
+  font-weight: 600;
+  font-size: var(--page-content-subTitle-font-size);
+}
+.createAccountButton {
+  padding: 0.75rem;
+  border: none;
+  /**Code modified by Unnati on 13-10-2024
+  *Reason-Changed button color
+  */
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  /**End of code modification by Unnati on 13-10-2024
+  *Reason-Changed button color
+  */
+  border-radius: 4px;
+  cursor: pointer;
+  width: auto;
+}
+.createAccountButton:hover {
+  /**Code modified by Unnati on 13-10-2024
+  *Reason-Changed button color
+  */
+  background-color: var(--button-color-hover);
+  color: var(--button-font-color-hover) !important;
+  /**End of code modification by Unnati on 13-10-2024
+  *Reason-Changed button color
+  */
+}
+.registeredCustomer {
+  border: 1px solid #e5e5e5;
+  width: 100%;
+  background-color: var(--form-color);
+
+  padding: 25px;
+}
+.formInputContainer {
+  margin-bottom: 0.5rem;
+  /* padding-left: 20%; */
+  display: flex;
+  /* flex-direction: row; */
+  width: 100%;
+  flex-direction: column;
+}
+/**End of code addition by Unnati on 08-08-2024
+*Reason-Added subtitle color,create account button css
+*/
+
+.labels {
+  margin-bottom: 0.25rem;
+  text-align: left;
+  width: 40%;
+}
+
+.formInput {
+  height: 35px;
+
+  padding: 0.25rem;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  margin-bottom: 0.25rem;
+}
+
+.formInputError {
+  color: red;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+  padding-right: 1%;
+}
+
+.mandatoryField {
+  color: red;
+  margin-left: 0.25rem;
+  padding-right: 2px;
+}
+
+.formButtonContainer {
+  display: flex;
+  justify-content: left;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+/**Code added by Unnati on 08-08-2024
+*Reason-Added button container css
+*/
+.buttonContainer {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+/**End of code addition by Unnati on 08-08-2024
+*Reason-Added button container css
+*/
+.loginButton {
+  padding: 0.75rem;
+  border: none;
+  /**Code modified by Unnati on 13-10-2024
+  *Reason-Changed button color
+  */
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  /**End of code modification by Unnati on 13-10-2024
+  *Reason-Changed button color
+  */
+  border-radius: 4px;
+  cursor: pointer;
+  width: auto;
+}
+
+.loginButton:hover {
+  background-color: var(--button-color-hover);
+  color: var(--button-font-color-hover);
+}
+
+.forgotPassword {
+  text-align: left;
+}
+
+.labelfield {
+  width: 50%;
+}
+
+.mandatoryLabel {
+  display: flex;
+}
+
+.InputError {
+  display: flex;
+  flex-direction: column;
+}
+/**Code added by Unnati on 08-08-2024
+*Reason-Added description css
+*/
+.description {
+  color: var(--page-content-font-color);
+  padding: 10px;
+}
+/**End of code addition by Unnati on 08-08-2024
+*Reason-Added description css
+*/
+/**Code added by Unnati on 16-06-2024
+*Reason -To make login page responsive
+*/
+
+@media (max-width: 1200px) {
+  /* .pageContainer {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 35%;
+  } */
+
+  .imageContainer,
+  .formContainer {
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .formContainer {
+    padding-top: 1rem;
+    padding-right: 1rem;
+    padding-bottom: 1rem;
+    padding-left: 1rem;
+  }
+
+  .formInput {
+    width: auto;
+    max-width: none;
+  }
+
+  /* .formButtonContainer {
+    width: 100%;
+    justify-content: center;
+  } */
+
+  .signupButton {
+    width: 20%;
+  }
+}
+/**Code added by Unnati on 08-08-2024
+*Reason-Added media query for 780 px
+*/
+@media (max-width: 780px) {
+  .pageContainer {
+    margin-left: var(--page-margin-left);
+    margin-right: var(--page-margin-right);
+    margin-top: var(--page-margin-top);
+    margin-bottom: 20px;
+    min-height: 50vh;
+    text-align: var(--page-content-subTitle-text-align);
+  }
+  .loginContainer {
+    display: flex;
+    flex-direction: column;
+  }
+  .formContainer {
+    padding: 1rem;
+  }
+
+  .formInputContainer {
+    flex-direction: column;
+    align-items: left;
+  }
+
+  .labels {
+    text-align: left;
+  }
+
+  .formButtonContainer {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .loginButton {
+    width: 100%;
+    padding: 0.75rem 1.5rem;
+  }
+}
+/**End of code addition by Unnati on 08-08-2024
+*Reason-Added media query for 780 px
+*/
+/**Code commented by Unnati on 08-08-2024
+*Reason-This code is not in use
+*/
+/* @media (max-width: 576px) {
+  .pageContainer {
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 10vh;
+    margin-bottom: 3vh;
+    min-height: var(--page-min-height);
+    text-align: center;
+  }
+  .formContainer {
+    padding: 1rem;
+  }
+
+  .formInputContainer {
+    flex-direction: row;
+    align-items: baseline;
+  }
+
+  .formInput {
+    width: 100%;
+  }
+
+  .formButtonContainer {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .loginButton {
+    width: 40%;
+  }
+} */
+/**End of code commented by Unnati on 08-08-2024
+*Reason-This code is not in use
+*/
+
+/**End of code addition by Unnati on 16-06-2024
+*Reason -To make login page responsive
+*/
+/**End of code addition by Unnati on 24-06-2024
+*Reason-To have css page for login page
+*/

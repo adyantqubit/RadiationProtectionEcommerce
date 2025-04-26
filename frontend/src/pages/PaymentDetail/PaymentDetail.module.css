@@ -1,0 +1,107 @@
+/**Code added by Unnati on 08-10-2024
+*Reason-To add css for payment detal page
+*/
+.paymentContainer {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  /* Added by jhamman  24-10-2024
+  Reason - added min height for page*/
+  min-height: var(--page-min-height);
+  /* End of addition by jhamman  24-10-2024
+  Reason - added min height for page*/
+}
+
+.paymentSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.paymentScanner,
+.bankDetails {
+  flex: 1;
+}
+
+.instructionText {
+  font-size: 1.1em;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.scannerImage {
+  width: 150px;
+  height: 150px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+}
+
+.bankDetails {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.paymentMethodTitle {
+  font-size: 1.3em;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.instructionText {
+  font-size: 1.1em;
+  margin-bottom: 8px;
+}
+
+.buttonContainer {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.paymentButton {
+  /**Code modified by Unnati on 13-10-2024
+  *Reason-Changed button color
+  */
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+    /**End of code modification by Unnati on 13-10-2024
+  *Reason-Changed button color
+  */
+  font-size: 1.2em;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.paymentButton:hover {
+    /**Code modified by Unnati on 13-10-2024
+  *Reason-Changed button color
+  */
+  background-color: var(--button-color-hover);
+  color: var(--button-font-color-hover);
+    /**End of code modification by Unnati on 13-10-2024
+  *Reason-Changed button color
+  */
+}
+/*End of code addition Unnati on 08-10-2024
+*Reason-To add css for payment detal page
+*/
+
+/**
+ * Added by - Ashlekh on 20-10-2024
+ * Reason - To apply style on antd modal
+ */
+.modalText{
+  font-size: var(--modal-font-size);
+}
+/**
+ * End of code - Ashlekh on 20-10-2024
+ * Reason - To apply style on antd modal
+ */

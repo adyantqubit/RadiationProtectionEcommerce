@@ -1,0 +1,522 @@
+/**
+ * Added by - Ashlekh on 04-11-2024
+ * Reason - For styling of Wishlist
+ */
+
+.pageHeading {
+  font-size: var(--page-heading-font-size);
+}
+.pageMain {
+  padding: 30px 0 30px;
+  min-height: 500px;
+  margin-left: 29.094px;
+  margin-right: 29.094px;
+  font-family: var(--page-font-family);
+  /**
+   * Added by - Ashlekh on 22-11-2024
+   * Reason - To display background image
+   */
+  background-image: url(../../assets/Group.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  overflow: hidden;
+  /**
+    * End of code - Ashlekh on 22-11-2024
+    * To display background image
+    */
+}
+.pageContent {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.title {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+.totalProduct {
+  font-size: var(--page-content-subtitle-font-size);
+  font-weight: 600;
+  text-align: center;
+  padding-bottom: 2px;
+}
+.tableHeading {
+  border-top: 1px solid #ccc;
+  display: flex;
+  /* justify-content: space-between; */
+  justify-content: center;
+  column-gap: 2%;
+  border-bottom: 4px solid #ccc;
+  font-size: var(--page-content-font-size);
+  font-weight: 600;
+  padding-bottom: 2px;
+  padding-top: 2px;
+}
+.productNameHeading {
+  /* width: 70%; */
+  /* width: 40%; */
+  width: 32%;
+}
+.productColorHeading {
+  /* width: 8%; */
+  width: 3.7%;
+}
+.productPriceHeading {
+  width: 2.5%;
+}
+.tableDataSubContainer {
+  display: flex;
+  /* justify-content: space-between; */
+  justify-content: center;
+  column-gap: 3%;
+  font-size: var(--page-content-font-size);
+  padding-top: 1%;
+}
+.imageAndNameContainer {
+  display: flex;
+  /* width: 70%; */
+  /* width: 40%; */
+  width: 32%;
+  gap: 0.5em;
+}
+
+.image {
+  /**
+   * Code changed by - Ashlekh on 29-11-2024
+   * Reason - To decrease image height
+   */
+  /* height: 150px;
+    width: 150px; */
+  height: 100px;
+  width: 90px;
+  /**
+     * End of code - Ashlekh on 29-11-2024
+     * Reason - To decrease image height
+     */
+}
+.productNameContainer {
+  color: #000;
+}
+.productColorContainer {
+  /* width: 8%; */
+  width: 2.5%;
+}
+.priceContainer {
+  width: 2.5%;
+}
+.productColor {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+}
+
+.buttonContainer {
+  display: flex;
+  justify-content: end;
+  margin-bottom: 0.5%;
+  column-gap: 1%;
+}
+/**
+ * Added by - Ashlekh on 29-11-2024
+ * Reason - To apply css for button
+ */
+.buttonHeading {
+  /* width: 7%; */
+  width: 13%;
+  display: flex;
+  justify-content: center;
+}
+.moveToCartContainer1,
+.deleteButton1 {
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: var(--page-content-font-size);
+  /* width: 50%; */
+  /* height: 20%; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* .deleteButton1 {
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: var(--page-content-font-size);
+  width: 35%;
+  height: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} */
+.buttonContainer1 {
+  /* display: flex;
+  flex-direction: column;
+  width: 7%;
+  align-items: center;
+  padding-top: 1%;
+  row-gap: 9%; */
+  display: flex;
+  width: 12%;
+  justify-content: space-between;
+  align-items: baseline;
+  /* column-gap: 8%; */
+}
+/**
+ * End of code - Ashlekh on 29-11-2024
+ * Reason - To apply css for button
+ */
+.moveToCartContainer {
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: var(--page-content-font-size);
+  width: 6%;
+}
+.deleteButton {
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: var(--page-content-font-size);
+  /* width: 3.8%; */
+  width: 4.5%;
+}
+.squareContainer {
+  background-color: #fff;
+  padding: 8px;
+  height: 35px;
+  width: 40px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  margin-top: 0.5%;
+  margin-bottom: 0.5%;
+}
+.squareIcon {
+  display: flex;
+  font-size: 15px;
+  justify-content: center;
+}
+
+.formInputError {
+  color: red;
+  font-size: 14px;
+  margin-top: 0px;
+}
+
+.productSizes {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+.sizeMessage {
+  display: flex;
+}
+.availabilityMessage {
+  padding-left: 2%;
+  color: orange;
+}
+.sizeBoxes {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.sizeBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 50px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.3s;
+  position: relative;
+  margin: 2px;
+}
+
+.sizeBox:hover {
+  background-color: #f0f0f0;
+}
+/**
+   * Added by - Ashlekh on 18-11-2024
+   * Reason - If quantity is not present then to disable size
+   */
+.disabledSize {
+  pointer-events: none;
+  opacity: 0.5;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+.productPriceContainer {
+  display: flex;
+}
+.mrpText {
+  text-decoration: line-through;
+  text-decoration-color: #000;
+  color: red;
+}
+/**
+   * End of code - Ashlekh on 18-11-2024
+   * Reason - If quantity is not present then to disable size
+   */
+
+/**
+    * Added by - Ashlekh on 19-11-2024
+    * Reason - To apply css in noDataFoundText
+    */
+.noDataFoundText {
+  text-align: center;
+}
+/**
+     * End of code - Ashlekh on 19-11-2024
+     * Reason - To apply css in noDataFoundText
+     */
+
+/**
+ * Added by - Ashlekh on 03-12-2024
+ * Reason - To apply css in customization (in model)
+ */
+.popupContent {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 20px;
+}
+.checkboxGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.checkboxGroup label {
+  font-size: 16px;
+  color: #333;
+}
+.commentBox {
+  margin-bottom: 20px;
+  margin-top: 8px;
+}
+.commentInput {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+  font-family: "Arial", sans-serif;
+  resize: none;
+}
+
+.commentInput::placeholder {
+  color: #888;
+  font-family: "Arial", sans-serif;
+  font-size: 14px;
+}
+
+.submitButton {
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.selectedSize {
+  border: 1px solid #ff9900;
+  background-color: #fff7e6;
+  cursor: pointer;
+}
+/**
+ * End of code - Ashlekh on 03-12-2024
+ * Reason - To apply css in customization (in model)
+ */
+
+/**
+ * Added by - Ashish Dewangan on 16-12-2024
+ * Reason - To style size error validation text
+ */
+.sizeErrorText {
+  color: red;
+  font-size: var(--page-content-font-size);
+}
+/**
+ * End of addition by - Ashish Dewangan on 16-12-2024
+ * Reason - To style size error validation text
+ */
+.buttonContainerPhoneView {
+  display: none;
+}
+.square {
+  background-color: #fff;
+  padding: 5px;
+  height: 29px;
+  width: 29px;
+  border: 1px solid #ccc;
+}
+.squareIcon {
+  display: flex;
+  font-size: 15px;
+  justify-content: center;
+}
+/**
+   * Added by - Ashlekh on 28-12-2024
+   * Reason - To apply style in unavailable message
+   */
+.unavailableMessage {
+  font-size: var(--page-validation-font-size);
+  font-weight: bold;
+  color: red;
+}
+/**
+   * End of code - Ashlekh on 28-12-2024
+   * Reason - To apply style in unavailable message
+   */
+
+@media (max-width: 1400px) {
+  .buttonContainer1 {
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.5em;
+  }
+}
+/* Addition by Om Shrivstava on 15-12-2024
+Reason : Add css in phone view */
+@media (max-width: 940px) {
+  .productColorContainer {
+    display: inline-flex;
+    margin-left: -0.5em;
+    width: 8%;
+  }
+  .priceContainer {
+    width: 8%;
+  }
+  .tableHeading {
+    justify-content: unset;
+  }
+  .productNameHeading {
+    /* width: 43%; */
+    text-align: center;
+  }
+  .productColorHeading {
+    width: 8%;
+  }
+  .buttonContainer1 {
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.5em;
+  }
+
+  .tableDataSubContainer {
+    justify-content: space-between;
+    gap: 0.5em;
+  }
+
+  .tableHeading {
+    justify-content: space-between;
+    gap: 0;
+  }
+
+  .buttonHeading {
+    margin-left: 4em;
+  }
+
+  /* .imageAndNameContainer {
+    flex-direction: column;
+    gap: 0.5em;
+    text-align: center;
+  } */
+}
+@media (max-width: 620px) {
+  .productColorHeading {
+    width: 8%;
+  }
+  .buttonContainer1 {
+    display: none;
+  }
+  .pageContent {
+    padding: 5px;
+  }
+  .buttonHeading {
+    display: none;
+  }
+  .pageMain {
+    margin: 2px;
+  }
+  .tableDataSubContainer {
+    /* column-gap: 23%; */
+    justify-content: space-between;
+  }
+  .tableHeading {
+    column-gap: 25.5%;
+  }
+
+  .imageAndNameContainer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .tableHeading,
+  .tableDataSubContainer {
+    padding: 1em;
+    justify-content: space-between;
+  }
+
+  .buttonContainerPhoneView {
+    display: flex;
+    width: 140px;
+    flex-direction: row-reverse;
+    justify-content: center;
+    gap: 4px;
+    padding: 0.5em 0;
+    align-items: center;
+  }
+
+  .productColorContainer {
+    justify-content: center;
+  }
+
+  .imageAndNameContainer {
+    flex-direction: column-reverse;
+  }
+
+  .priceContainer {
+    margin-right: 0.5em;
+  }
+
+  .productColor {
+    width: 15px;
+    height: 15px;
+    border-radius: unset;
+    border: 1px solid #ccc;
+    border: 1px solid #253fcf;
+  }
+
+  .productColorHeading {
+    margin-right: 0.25em;
+  }
+  .productPriceHeading {
+    margin-right: 2em;
+  }
+}
+@media (max-width: 360px) {
+  .pageContent {
+    padding: 12px;
+  }
+}
+/* End of addition by Om Shrivstava on 15-12-2024
+Reason : Add css in phone view */

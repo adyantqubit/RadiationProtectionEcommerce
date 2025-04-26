@@ -1,0 +1,182 @@
+/**Code added by Unnati on 02-06-2024
+   * Reason-To have FAQ
+   */
+.pageHeading {
+  margin-bottom: 15px;
+  color: var(--page-content-title-font-color);
+  font-size: var(--page-heading-font-size);
+  /**Code added by Unnati on 03-10-2024
+  *Reason-Added textAlign
+  */
+  text-align: var(--page-heading-text-align); 
+  /*End of code addition by Unnati on 03-10-2024
+  *Reason-Added textAlign
+  */
+}
+.pageFrame {
+  background-image: var(--page-background-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+.pageContainer {
+  margin-left: var(--page-margin-left);
+  margin-right: var(--page-margin-right);
+  margin-top: var(--page-margin-top);
+  margin-bottom: var(--page-margin-bottom);
+  min-height: var(--page-min-height);
+  text-align: var(--page-content-subTitle-text-align);
+  color: var(--page-content-subTitle-font-color);
+  font-size: var(--page-content-subTitle-font-size);
+}
+.title {
+  color: var(--header-background-color-dark);
+  font-weight: normal;
+  margin-bottom: 15px;
+}
+
+.faqContainer {
+  text-align: left;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  /* align-content: flex-start; */
+  flex-direction: column;
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+.pageContent {
+  margin-left: var(--page-margin-left);
+  margin-right: var(--page-margin-right);
+  margin-top: var(--page-margin-top);
+  margin-bottom: var(--page-margin-bottom);
+  min-height: var(--page-min-height);
+  text-align: center;
+}
+
+.faqItem {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
+}
+
+.faqItem:hover {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.question {
+  width: 100%;
+  background-color: #eeedec;
+  color: black;
+  padding: 20px;
+  font-weight: bold;
+  font-size: 1.2em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.icon {
+  transition: transform 0.3s ease;
+}
+
+.open {
+  transform: rotate(180deg);
+}
+
+.closed {
+  transform: rotate(0deg);
+}
+
+.answer {
+  width: 100%;
+  background-color: white;
+  padding: 20px;
+  font-size: 1em;
+  color: #333;
+}
+
+.bannerHeading {
+  text-align: center;
+  padding: 1%;
+}
+
+.bannerContainer {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.bannerImage {
+  margin-top: 2%;
+  width: 100%;
+  height: 350px;
+}
+
+.bannerHeading {
+  position: absolute;
+  top: 50%;
+  left: 30%;
+  transform: translate(-50%, -50%);
+  font-size: 3rem;
+  color: rgb(17, 17, 17);
+}
+@media (max-width: 721px) {
+   /* Modification and addition by Om Shrivastava on 20-12-2024
+    Reason : Set the margin and padding globally */
+  /* .pageContainer {
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-bottom: 5%;
+  } */
+  .pageFrame {
+    margin-left: var(--phone-view-margin-left);
+    margin-right: var(--phone-view-margin-right);
+    /* End of modification and addition by Om Shrivastava on 20-12-2024
+    Reason : Set the margin and padding globally */
+  }
+}
+/**Code added by Unnati on 16-06-2024
+*Reason-To make faq page responsive
+*/
+@media (max-width: 467px) {
+  .pageContainer {
+    margin-bottom: 5%;
+  }
+  .faqContainer {
+    margin-left: 5%;
+    margin-right: 5%;
+  }
+
+  .question {
+    font-size: 1em;
+    padding: 15px;
+  }
+
+  .icon {
+    font-size: 1.2em;
+  }
+
+  .bannerHeading {
+    font-size: 2rem;
+    left: 20%;
+  }
+
+  .bannerImage {
+    height: 250px;
+  }
+}
+
+/**End of code addition by Unnati on 16-06-2024
+*Reason-To make faq page responsive
+*/
+
+/**End of code addition by Unnati on 02-06-2024
+ * Reason-To have FAQ
+ */

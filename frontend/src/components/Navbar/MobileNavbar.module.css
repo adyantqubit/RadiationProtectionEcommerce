@@ -1,0 +1,89 @@
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 1rem;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  z-index: 999;
+}
+
+.show {
+  left: 0;
+}
+
+.sideMenu {
+  width: 250px;
+  background-color: #fff;
+  height: 100%;
+  padding: 2rem 1rem;
+  position: relative;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.closeIcon {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 20px;
+  cursor: pointer;
+
+  & svg {
+    fill: black;
+  }
+}
+
+.navContainer {
+  display: flex;
+  flex: 1;
+  flex-direction: row;
+  gap: 5rem;
+  & .listItems > a {
+    display: block;
+    color: whitesmoke;
+
+    &:hover {
+      color: #ccc;
+    }
+  }
+}
+
+
+.listContainer {
+  list-style: none;
+  padding: 0;
+  margin-top: 2rem;
+}
+
+.listItems {
+  margin: 1rem 0;
+  color: black;
+}
+
+.contactUsContainer {
+  font-weight: bold;
+  color: #007acc;
+}
+
+/* Show hamburger only on smaller screens */
+@media (max-width: 1000px) {
+  .hamburger {
+    display: block;
+  }
+
+  .listItems {
+    color: black;
+  }
+
+  .navContainer {
+    display: none;
+  }
+}

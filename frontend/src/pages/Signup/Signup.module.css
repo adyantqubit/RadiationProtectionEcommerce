@@ -1,0 +1,414 @@
+/**Code added by Unnati on 24-05-2024
+*Reason-To have css for signup page
+*/
+
+.pageFrame {
+  background-image: var(--page-background-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.coloredBackground {
+  background-color: #ffffff;
+  border-radius: 10px;
+}
+
+.pageContainer {
+  margin-left: var(--page-margin-left);
+  margin-right: var(--page-margin-right);
+  margin-top: var(--page-margin-top);
+  margin-bottom: var(--page-margin-bottom);
+  min-height: var(--page-min-height);
+  text-align: var(--page-content-subTitle-text-align);
+}
+
+/* Added by jhamman on 13-10-2024
+Reason - added css for title*/
+.loginTitle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* End of addition by jhamman on 13-10-2024
+Reason - added css for title*/
+
+/**Code added by Unnati on 08-08-2024
+*Reason-Added subtitle color and signup container CSS
+*/
+.subTitleColor {
+  color: var(--page-content-subTitle-font-color);
+  /* Commented by jhamman on 23-10-2024
+  Reason - removed border from bottom*/
+  /* border-bottom: 1px solid #e5e5e5; */
+  /* End of commentation by jhamman on 23-10-2024
+  Reason - removed border from bottom*/
+  padding-bottom: 5px;
+  font-weight: 600;
+  font-size: var(--page-content-subTitle-font-size);
+}
+.signupContainer {
+  height: 100%;
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+/**End of code addition by Unnati on 08-08-2024
+*Reason-Added subtitle color and signup container CSS
+*/
+.imageContainer {
+  width: 50%;
+  position: relative;
+}
+
+.formContainer h1 {
+  text-align: center;
+  padding-bottom: 30px;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+}
+
+.imageContainer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--button-color);
+  opacity: 0.8;
+  z-index: 2;
+}
+
+.formContainer {
+  width: 100%;
+  border: 1px solid #e5e5e5;
+  padding: 25px;
+  background-color: var(--form-color);
+}
+/**Code added by Unnati on 08-08-2024
+*Reason-Added signin information,input container css 
+*/
+.signinInformation {
+  border: 1px solid #e5e5e5;
+  width: 100%;
+  background-color: var(--form-color);
+  padding: 25px;
+}
+
+/* Added by jhamman on 18-10-2024
+  Reason - create css*/
+.genderOptionsContainer {
+  display: flex;
+  align-items: center;
+  gap: 5%;
+}
+.genderLabelAndInput {
+  /**
+   * Added by - Ashlekh on 06-12-2024
+   * Reason - To display gender text in center
+   */
+  display: flex;
+  align-items: center;
+  /**
+   * End of code - Ashlekh on 06-12-2024
+   * Reason - To display gender text in center
+   */
+}
+
+.genderOption{
+  color: var(--page-content-subTitle-font-color);
+  /* Commented by jhamman on 23-10-2024
+  Reason - removed border from bottom*/
+  /* border-bottom: 1px solid #e5e5e5; */
+  /* End of commentation by jhamman on 23-10-2024
+  Reason - removed border from bottom*/
+  /* padding-bottom: 5px; */
+  font-size: var(--page-content-subTitle-font-size);
+  margin-left: 5px;
+}
+
+.createAccountButton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #e5e5e5;
+  width: 100%;
+  background-color: var(--form-color);
+  padding: 25px;
+}
+/* End of addition by jhamman on 18-10-2024
+  Reason - create css*/
+
+.InputContainer {
+  margin-top: 20px;
+  display: flex;
+  gap: 10%;
+}
+.subTitleColor {
+  color: var(--page-content-subTitle-font-color);
+  /* Commented by jhamman on 23-10-2024
+  Reason - removed border from bottom*/
+  /* border-bottom: 1px solid #e5e5e5; */
+  /* End of commentation by jhamman on 23-10-2024
+  Reason - removed border from bottom*/
+  padding-bottom: 5px;
+  font-weight: 600;
+  font-size: var(--page-content-subTitle-font-size);
+}
+/**End of code addition by Unnati on 08-08-2024
+*Reason-Added signin information,input container css 
+*/
+.formInputContainer {
+  margin-bottom: 0.5rem;
+  /* padding-left: 20%; */
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+
+  /* Added by jhamman on 18-10-2024
+  Reason - added margin top*/
+  /* margin-top: 20px; */
+  /* End of addition by jhamman on 18-10-2024
+  Reason - added margin top*/
+}
+
+/* Added by jhamman on 18-10-2024
+Reason - gap between email and heding not uniform*/
+.signinInformationContainer {
+  margin-top: 20px;
+}
+/* End of addition by jhamman on 18-10-2024
+Reason - gap between email and heding not uniform*/
+
+.labels {
+  margin-bottom: 0.25rem;
+  text-align: left;
+}
+
+.formInput {
+  width: 100%;
+  padding: 0.25rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-bottom: 0.25rem;
+  height: 35px;
+}
+
+.formInputError {
+  color: red;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+  padding-right: 1%;
+}
+
+.mandatoryField {
+  color: red;
+  margin-left: 0.25rem;
+  padding-right: 2px;
+}
+
+.formButtonContainer {
+  display: flex;
+  justify-content: left;
+}
+
+.signupButton {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  /**Code added by Unnati on 14-08-2024
+  *Reason-Modified color
+  */
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  /**End of code addition by Unnati on 13-10-2024
+  *Reason-Modified color
+  */
+  border-radius: 4px;
+  cursor: pointer;
+  width: auto;
+}
+
+.signupButton:hover {
+  /**Code added by Unnati on 13-10-2024
+  *Reason-Modified color
+  */
+  background-color: var(--button-color-hover);
+  color: var(--button-font-color-hover);
+  /**End of code addition by Unnati on 13-10-2024
+  *Reason-Modified color
+  */
+}
+
+.forgotPassword {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--page-content-font-size);
+  font-weight: var(--page-content-font-weight);
+  gap: 10px;
+}
+/* Added by jhamman on 19-10-2024
+Reason - added design to link*/
+.forgetPasswordLink{
+  font-size: var(--page-content-font-size);
+  font-weight: var(--page-content-font-weight);
+  text-decoration: underline;
+}
+/* End of addition by jhamman on 19-10-2024
+Reason - added design to link*/
+
+.labelfield {
+  width: 50%;
+}
+
+.mandatoryLabel {
+  display: flex;
+}
+.eyeIcon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.colon {
+  padding-left: 2%;
+}
+
+@media (max-width: 1200px) {
+  .imageContainer,
+  .formContainer {
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .formContainer {
+    padding-top: 1rem;
+    padding-right: 1rem;
+    padding-bottom: 1rem;
+    padding-left: 1rem;
+  }
+
+  .formInput {
+    width: 100%;
+  }
+}
+
+/* Added by jhamman on 28-10-2024
+Reason - Gender options not getting space in row*/
+@media (max-width: 1050px) {
+  .genderOptionsContainer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+/* End of addition by jhamman on 28-10-2024
+Reason - Gender options not getting space in row*/
+
+/**Code modified by Unnati on 08-08-2024
+*Reason-Added media query 
+*/
+@media (max-width: 780px) {
+  .pageContainer {
+    margin-left: var(--page-margin-left);
+    margin-right: var(--page-margin-right);
+    margin-top: 30px;
+    margin-bottom: 20px;
+    min-height: 50vh;
+    text-align: var(--page-content-subTitle-text-align);
+  }
+
+  .signupContainer {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+  .formContainer {
+    padding: 1rem;
+  }
+
+  .labels {
+    text-align: left;
+  }
+
+  .formButtonContainer {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .signupButton {
+    padding: 0.75rem 1.5rem;
+  }
+  /* Added by jhamman on 28-10-2024
+Reason - Gender options have width because sign in information rendered below*/
+  .genderOptionsContainer {
+    flex-direction: row;
+  }
+  /* End of addition by jhamman on 28-10-2024
+Reason - Gender options have width because sign in information rendered below*/
+}
+/**End of code modification by Unnati on 08-08-2024
+*Reason-Added media query 
+*/
+/**Code commented by Unnati on 08-08-2024
+*Reason-This code is not in use
+*/
+/* @media (max-width: 576px) {
+  .pageContainer {
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 10vh;
+    margin-bottom: 3vh;
+    min-height: var(--page-min-height);
+    text-align: center;
+  }
+  .formContainer {
+    padding: 1rem;
+  }
+
+  .formInput {
+    width: 100%;
+    padding-right: 40px;
+  }
+
+  .formButtonContainer {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .signupButton {
+    width: 40%;
+  }
+} */
+/**End of code commented by Unnati on 08-08-2024
+*Reason-This code is not in use
+*/
+/**End of code addition by Unnati on 24-05-2024
+*Reason-To have css for signup page
+*/
+
+/* Added by jhamman on 28-10-2024
+Reason - Gender options not getting space in row*/
+@media (max-width: 430px) {
+  .genderOptionsContainer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+/* End of addition by jhamman on 28-10-2024
+Reason - Gender options not getting space in row*/

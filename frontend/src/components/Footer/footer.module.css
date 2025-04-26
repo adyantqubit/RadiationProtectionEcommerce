@@ -1,0 +1,936 @@
+/* :root {
+  --header-top-color: #020604;
+  --header-two-color: #132a1a;
+  --header-three-color: #49724a;
+  --cart-badge-col: #73966e;
+  --header-font-color: #ffffff;
+} */
+
+/**Code added by Unnati on 24-05-2024
+*Reason-To have CSS for footer
+*/
+/**Code added by Unnati on 07-08-2024
+*Reason-To have css for page frame
+*/
+.pageFrame {
+  background-image: var(--page-background-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  /**Code modified by Unnati on 18-10-2024
+  *Reason-Modified css
+  */
+  font-family: var(--page-font-family);
+  /**end of code by Unnati on 18-10-2024
+  *Reason-Modified css
+  */
+}
+/**End of code addition by Unnati on 07-08-2024
+*Reason-To have css for page frame
+*/
+.footerContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  /* background-color: var(--header-three-color); */
+  /* background: rgb(28,89,47);
+background: radial-gradient(circle, rgba(28,89,47,1) 27%, rgba(43,54,43,1) 100%); */
+  /* height: 66vh; */
+  height: 25%;
+}
+
+.topRow {
+  display: flex;
+  /* justify-content: space-between; */
+  width: 100%;
+  /* height: 10vh; */
+  /* height: 6vh; */
+  /* height: 7vh; */
+  /**Code modified by Unnati on 13-10-2024
+  *Reason-Changed button color
+  */
+  /* background-color: var(--header-three-color); */
+  /* background: rgb(28,89,47);
+background: radial-gradient(circle, rgba(28,89,47,1) 27%, rgba(43,54,43,1) 100%); */
+  background: transparent;
+  color: var(--footer-font-color);
+  /**End of code modification by Unnati on 13-10-2024
+  *Reason-Changed button color
+  */
+  font-family: var(--page-font-family);
+  padding-top: 10px;
+}
+.middleRow {
+  /* height: 50vh; */
+  height: 25%;
+  width: 100%;
+  padding-top: 1.25rem;
+  /* padding-bottom: 20px; */
+  /* background-color: var(--header-three-color); */
+  /* background: rgb(28,89,47);
+background: radial-gradient(circle, rgba(28,89,47,1) 27%, rgba(43,54,43,1) 100%); */
+  /* background-image: url(../../../public/footerbg.jpeg); */
+  background: transparent;
+  color: var(--footer-font-color);
+  /* background-position: center;
+  background-size: cover; */
+
+  font-family: var(--page-font-family);
+}
+
+.footerBannerCont {
+  background: url(../../assets/Header@1.jpg);
+  width: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+/**Code modified by Unnati on 14-10-2024
+*Reason-Modified css
+*/
+.bottomRow {
+  display: flex;
+  /* flex-direction: row; */
+  width: 100%;
+  /* height: 6vh; */
+  /* height: 4vh; */
+  padding: 0.125rem;
+  /* padding: 25px 0; */
+  /**Code modified by Unnati on 13-10-2024
+  *Reason-Changed button color
+  */
+  /* background-color: var(--header-three-color); */
+  /* background: rgb(28,89,47);
+background: radial-gradient(circle, rgba(28,89,47,1) 27%, rgba(43,54,43,1) 100%); */
+/* background-color: #ead94c; */
+background-color: var(--footer-top-background-color);
+  color: #000;
+  /**End of code modification by Unnati on 13-10-2024
+  *Reason-Changed button color
+  */
+  align-items: center;
+  /* align-content: center; */
+  /* justify-content: center; */
+  justify-content: space-around;
+}
+/**End of code modification by Unnati on 14-10-2024
+*Reason-Modified css
+*/
+.topRowContainer {
+  width: 100%;
+  margin-left: 25px;
+  margin-right: 25px;
+  display: flex;
+  /* justify-content: space-between; */
+  font-family: var(--page-font-family);
+}
+
+.newsletterContainer {
+  display: flex;
+  align-items: center;
+  /* flex: 0 0 66.666667%; */
+  width: 100%;
+}
+
+.newsletter {
+  /* padding-left: 15px;
+  padding-right: 15px; */
+  height: 100%;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.footerNewsletter {
+  /* padding-top: 30px;
+  padding-bottom: 30px; */
+  height: 100%;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+/**Code added by Unnati on 23-10-2024
+*Reason-Added modal css
+*/
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  position: relative;
+  max-width: 95%;
+  max-height: 95%;
+  overflow: auto;
+}
+
+.closeButton {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 24px;
+  cursor: pointer;
+  color: black;
+}
+
+.sizeChartImage {
+  width: 100%;
+  height: auto;
+}
+/**End of code addition by Unnati on 23-10-2024
+*Reason-Added modal css
+*/
+.newsletterText {
+  /**Code modified by Unnati on 18-10-2024
+  *Reason-Modified css
+  */
+  /* font-size: medium; */
+  color: var(--footer-font-color);
+  /**end of code by Unnati on 18-10-2024
+  *Reason-Modified css
+  */
+  /* width: 40%; */
+  font-weight: bold;
+  font-size: var(--page-content-title-font-size);
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.emailInputWrapper {
+  height: 30px;
+}
+.inputContainer {
+  /* width: 60%; */
+  display: flex;
+  /* align-items: center; */
+  /* align-items: flex-end; */
+  /* height: 135%; */
+  /* height: 100%; */
+  /* flex-direction: column; */
+  justify-content: center;
+  /* gap: 10px; */
+  flex-direction: column;
+}
+
+.newsletterInput {
+  padding: 0.5em;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  margin-right: 0;
+  height: 100%;
+  width: 300px;
+  outline: none;
+  /**Code modified by Unnati on 18-10-2024
+  *Reason-Modified css
+  */
+  font-size: var(--page-content-font-size);
+
+  /**end of code by Unnati on 18-10-2024
+  *Reason-Modified css
+  */
+}
+.inputEmail {
+  display: flex;
+  /* width: 80%; */
+  width: 300px;
+  /* height: 100px; */
+  height: 30px;
+  color: #020604;
+  /* padding-top: 18px; */
+  /* padding-top: 25px; */
+}
+.formInputError {
+  /* min-height: 1.5em; */
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  font-size: 10px;
+  width: 210px;
+  text-align: center;
+  padding: 5px 0;
+}
+
+.formInputError.visible {
+  visibility: visible;
+  opacity: 1;
+}
+.subscribeButton {
+  padding: 0.5em 1em;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  height: 100%;
+  /**Code added by Unnati on 18-10-2024
+  *Reason-Added css
+  */
+  background-color: #EAD94C;
+  color: #000;
+  font-weight: 500;
+  font-size: var(--button-font-size);
+  font-family: var(--page-font-family);
+  /**End of code addition by Unnati on 18-10-2024
+  *Reason-Added css
+  */
+}
+/**Code added by Unnati on 27-11-2024
+*Reason-Added button hover
+*/
+.subscribeButton:hover {
+  background-color: var(--button-color-hover);
+  color: var(--button-font-color-hover);
+}
+/**End of code addition by Unnati on 27-11-2024
+*Reason-Added button hover
+*/
+
+/* .icons {
+  padding: 30px 30px 20px 30px;
+} */
+
+.icons {
+  display: flex;
+}
+
+.row {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  margin-bottom: 1%;
+}
+.row .container {
+  margin-left: 15px;
+  margin-right: 15px;
+}
+.middleRowContainer {
+  height: 100%;
+  margin-left: 15px;
+  margin-right: 15px;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+.col4 {
+  /* padding-left: 15px;
+  padding-right: 15px; */
+  flex: 0 0 25%;
+  max-width: 25%;
+}
+.col3 {
+  /* padding-left: 15px;
+  padding-right: 15px; */
+  flex: 0 0 25%;
+  max-width: 25%;
+}
+.col2 {
+  /* padding-left: 15px;
+  padding-right: 15px; */
+  flex: 0 0 25%;
+  max-width: 25%;
+}
+
+.col2, .col3, .col4 {
+  display: flex;
+  flex-direction: column;
+} 
+
+.contentFooter > ul,
+.contactUscontentFooter > ul {
+  display: flex;
+  flex-direction: column;
+
+}
+
+.text {
+  color: var(--header-font-color-dark);
+  text-decoration: none;
+}
+
+/* .text:hover {
+  color: var(--button-color);
+} */
+
+.heading {
+  margin-bottom: 10px;
+  font-size: var(--page-content-title-font-size);
+  color: var(--header-top-color);
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.contactUsHeading {
+  font-size: var(--page-content-title-font-size);
+  color: var(--header-top-color);
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.contactUscontentFooter {
+  font-size: var(--page-content-title-font-size);
+  color: var(--header-top-color) !important;
+  margin-left: 45px;
+}
+
+.contactUscontentFooter a {
+  color: var(--header-top-color);
+}
+
+.contactUscontentFooter ul li {
+  width: 100%;
+  text-decoration: none;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.contentFooter {
+  font-size: var(--page-content-title-font-size);
+  color: var(--header-top-color) !important;
+}
+
+.contentFooter a {
+  color: var(--header-top-color);
+}
+.contentFooter ul li {
+  width: 100%;
+  text-decoration: none;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.iconLabel {
+  width: 100%;
+  text-align: center;
+  /**
+   * Added by - Ashlekh on 02-12-2024
+   * Reason - To keep My Orders in center
+   */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /**
+   * End of code - Ashlekh on 02-12-2024
+   * Reason - To keep My Orders in center
+   */
+}
+
+/* Added by jhamman on 20-10-2024
+Reason - Address in footer is not looking good*/
+.label {
+  /* width: 60%; */
+}
+/* End of addition by jhamman on 20-10-2024
+Reason - Address in footer is not looking good*/
+
+.contactInfo {
+  display: flex;
+}
+
+.reactIcon {
+  font-size: var(--page-content-font-size);
+  color: var(--header-font-color-dark);
+  padding-right: 5px;
+}
+
+.iconContainer {
+  display: flex;
+  align-items: center;
+  /* flex: 0 0 33.333333%;
+  max-width: 33.333333%; */
+  /* background-color: rgba(0, 0, 0, 0.1); */
+}
+
+.socialIcon {
+  display: inline-flex;
+  margin-right: 10px;
+}
+
+.img {
+  height: 25px;
+  width: 25px;
+}
+.centerText {
+  display: flex;
+}
+.leftText {
+  display: flex;
+}
+.copyright {
+  font-size: var(--page-content-title-font-size);
+  /* color: var(--footer-font-color); */
+  color: #000; 
+  /* margin-top: 1em; */
+  text-align: center;
+}
+.poweredBy {
+  font-size: var(--page-content-title-font-size);
+  /* color: var(--footer-font-color); */
+  color: #000; 
+  text-align: center;
+  /**
+   * Added by - Ashlekh on 21-01-2025
+   * Reason - To add underline in Powered by Adyant
+   */
+  text-decoration: underline;
+  /**
+   * End of code - Ashlekh on 21-01-2025
+   * Reason - To add underline in Powered by Adyant
+   */
+}
+.copyrightIcon {
+  /* color: var(--footer-font-color); */
+  color: #000; 
+  /* margin-top: 1em; */
+  text-align: center;
+  padding-right: 3px;
+}
+/**
+ * Added by - Ashlekh on 02-12-2024
+ * Reason - To apply css in My Orders
+ */
+.myOrderText {
+  cursor: pointer;
+}
+/**
+ * End of code - Ashlekh on 02-12-2024
+ * Reason - To apply css in My Orders
+ */
+/**Code modified by Unnati on 07-08-2024
+*Reason-To make footer responsive
+*/
+@media (max-width: 991px) {
+  .contactUscontentFooter {
+    margin-left: 25px;
+  }
+  /* .footerContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 70%;
+  }
+  .col4,
+  .col3,
+  .col2 {
+    padding-left: 15px;
+    padding-right: 15px;
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  .inputContainer {
+    width: 60%;
+    display: flex;
+    align-items: center;
+    height: 50%;
+  }
+  .topRow {
+    height: 15vh;
+  }
+  .topRowContainer {
+    display: flex;
+  }
+  .middleRow {
+    padding: 70px 0 30px;
+  }
+  .bottomRow {
+    height: 10vh;
+  }
+  .middleRow,
+  .bottomRow {
+    width: 100%;
+    display: flex;
+    flex: 0 0 100%;
+    flex-direction: column;
+    align-items: center;
+  } */
+
+  /* .middleRowContainer { */
+
+  /*Commented by jhamman on 27-10-2024
+    Reason - page is cutting from right*/
+  /* margin-left: 7%;
+    margin-right: 22.5px; */
+  /* End of commentation by jhamman on 27-10-2024
+    Reason - page is cutting from right*/
+  /* display: flex;
+    flex-direction: column;
+    width: 100%;
+  } */
+  /* .heading {
+    width: 100%;
+  }
+
+  .icons,
+  .footerNewsletter,
+  .contentFooter {
+    width: 100%;
+    display: flex;
+    align-items: center;
+  }
+
+  .iconContainer {
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  .newsletterContainer {
+    height: auto;
+    width: 100%;
+
+    justify-content: center;
+  }
+  .socialIcon {
+    margin: 5px;
+  }
+
+  .col2 {
+    width: 100%;
+  }
+
+  .contactInfo {
+    text-align: left;
+    margin-bottom: 10px;
+    flex: 0 0 100%;
+  }
+
+  .reactIcon {
+    margin-right: 5px;
+  }
+
+  .bottomRow {
+    width: 100%;
+    text-align: center;
+  }
+  .contentFooter {
+    align-content: left;
+  }
+  .copyright {
+    margin: 10px 0;
+  } */
+}
+
+@media (max-width: 730px) {
+  /**Code added by Unnati on 07-08-2024
+  *Reason-To make footer container responsive
+  */
+  .footerContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 70%;
+  }
+  /**End of code addition by Unnati on 07-08-2024
+  *Reason-To make footer container responsive
+  */
+  .col4,
+  .col3,
+  .col2 {
+    /* padding-left: 15px; */
+    /* padding-right: 15px; */
+    /* flex: 0 0 100%; */
+    max-width: 100%;
+  }
+  .col4 {
+    flex: 0 0 100%;
+    display: flex;
+    margin-bottom: 20px;
+  }
+  .col3,
+  .col2 {
+    flex: 0 0 33%;
+    /* display: flex; */
+    align-items: center;
+    justify-content: center;
+  }
+
+  .topRow {
+    /* height: 32vh; */
+  }
+  .topRowContainer {
+    display: flex;
+    /* flex-direction: column; */
+    /* height: 15vh; */
+  }
+  /* .middleRow {
+    padding: 70px 0 30px;
+  } */
+  .bottomRow {
+    height: 10vh;
+  }
+  .middleRow,
+  .bottomRow {
+    width: 100%;
+    display: flex;
+    flex: 0 0 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .middleRowContainer {
+    /* margin-left: 7%;
+    margin-right: 22.5px; */
+    display: flex;
+    /* flex-direction: column; */
+    flex-direction: row;
+    margin: 0px;
+    padding-left: 10px;
+    padding-right: 10px;
+    width: 100%;
+  }
+  .contactUsHeading {
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 0px;
+  }
+
+  .contactUscontentFooter ul li {
+    margin-bottom: 10px;
+  }
+
+  .heading {
+    width: 100%;
+    text-align: left;
+  }
+
+  .icons,
+  .contentFooter {
+    width: 100%;
+    display: flex;
+    align-items: center;
+  }
+  .footerNewsletter {
+    flex-direction: column;
+    /* align-items: center; */
+    align-items: flex-end;
+    justify-content: center;
+    row-gap: 20px;
+    /* padding: 0; */
+    /* height: 100%; */
+  }
+
+  .newsletterContainer {
+    /* display: flex; */
+    /* flex-direction: column;
+    align-items: center;
+    justify-content: center; */
+    /* flex: 0 0 100%;
+    max-width: 100%; */
+  }
+
+  /* .iconContainer {
+    flex: 0 0 100%;
+    max-width: 100%;
+  } */
+
+  .newsletter {
+    /* display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; */
+  }
+
+  /* .newsletterText {
+    width: 100%;
+    height: 50%;
+  } */
+
+  .inputContainer {
+    /* width: 100%; */
+    /* height: 35%; */
+  }
+  .socialIcon {
+    margin: 5px;
+  }
+
+  .col2 {
+    /* width: 100%; */
+  }
+
+  .contactInfo {
+    text-align: left;
+    margin-bottom: 5px;
+    /* flex: 0 0 100%; */
+  }
+
+  .reactIcon {
+    margin-right: 5px;
+  }
+
+  .bottomRow {
+    width: 100%;
+    text-align: center;
+  }
+  .contentFooter {
+    /* align-content: left; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .copyright {
+    /* margin: 10px 0; */
+    margin: 5px 0;
+  }
+
+  .leftText {
+    margin-bottom: 5px;
+  }
+  .copyrightIcon {
+    /* Addition by Om Shrivastava on 11-12-2024
+    Reason : Add the padding  */
+    padding-top: 1.3%;
+    /* End of addition by Om Shrivastava on 11-12-2024
+    Reason : Add the padding  */
+  }
+}
+/**End of code modification  by Unnati on 07-08-2024
+*Reason-To make footer responsive
+*/
+/**End of code addition by Unnati on 24-05-2024
+*Reason-To have CSS for footer
+*/
+
+@media (max-width: 550px) {
+  .topRowContainer {
+    margin-left: 8px;
+    margin-right: 8px;
+  }
+  .inputEmail {
+    width: 250px;
+  }
+  .newsletterInput {
+    width: 250px;
+  }
+  .subscribeButton {
+    padding: 5px;
+    font-size: 10px;
+  }
+  .img {
+    height: 20px;
+    width: 20px;
+  }
+  .socialIcon {
+    margin: 3px;
+  }
+  .iconLabel {
+    text-align: left;
+    /* Addition by Om Shrivastava on 11-12-2024
+    Reason : Unset the justify-content */
+    justify-content: unset;
+    /* End of addition by Om Shrivastava on 11-12-2024
+    Reason : Unset the justify-content */
+  }
+  .heading {
+    text-align: left;
+  }
+  .copyrightIcon {
+    /* Addition by Om Shrivastava on 11-12-2024
+  Reason : Add the padding  */
+    padding-top: 1.3%;
+    /* End of addition by Om Shrivastava on 11-12-2024
+  Reason : Add the padding  */
+  }
+  .contactUsHeading {
+    /* Modification and addition by Om Shrivastava on 11-12-2024
+    Reason : Change the width  */
+    /* width: 20%; */
+    width: 40%;
+    /* End of modification and addition by Om Shrivastava on 11-12-2024
+    Reason : Change the width  */
+  }
+}
+
+@media (max-width: 450px) {
+  .topRowContainer {
+    margin-left: 5px;
+    margin-right: 5px;
+  }
+
+  .newsletterContainer {
+    align-items: center;
+  }
+  .inputEmail {
+    /* width: 200px; */
+  }
+  .newsletterInput {
+    width: 200px;
+  }
+  .subscribeButton {
+    padding: 5px;
+    font-size: 10px;
+  }
+  .img {
+    height: 18px;
+    width: 18px;
+  }
+  .copyrightIcon {
+    /* Addition by Om Shrivastava on 11-12-2024
+  Reason : Add the padding  */
+    padding-top: 1.3%;
+    /* End of addition by Om Shrivastava on 11-12-2024
+  Reason : Add the padding  */
+  }
+  .formInputError {
+    width: 180px;
+  }
+}
+
+@media (max-width: 400px) {
+  .inputEmail {
+    /* width: 150px; */
+    width: 100%;
+  }
+  .newsletterInput {
+    width: 180px;
+  }
+  .subscribeButton {
+    padding: 2px;
+    font-size: 8px;
+  }
+  .copyrightIcon {
+    /* Addition by Om Shrivastava on 11-12-2024
+  Reason : Add the padding  */
+    padding-top: 1.3%;
+    /* End of addition by Om Shrivastava on 11-12-2024
+  Reason : Add the padding  */
+  }
+}
+
+@media (max-width: 360px) {
+  .newsletterInput {
+    width: 160px;
+  }
+  .contactUsHeading {
+    /* Modification and addition by Om Shrivastava on 11-12-2024
+      Reason : Change the width  */
+    /* width: 20%; */
+    width: 40%;
+    /* End of modification and addition by Om Shrivastava on 11-12-2024
+      Reason : Change the width  */
+  }
+}
+
+@media (max-width: 340px) {
+  .newsletterInput {
+    width: 140px;
+  }
+}

@@ -1,0 +1,937 @@
+/**Code added by Unnati on 20-07-2024
+*Reason-To have css for checkout page
+*/
+.pageContainer {
+  margin-left: var(--page-margin-left);
+  margin-right: var(--page-margin-right);
+  margin-top: var(--page-margin-top);
+  margin-bottom: var(--page-margin-bottom);
+  min-height: var(--page-min-height);
+  text-align: var(--page-content-subTitle-text-align);
+}
+.pageFrame {
+  background-image: var(--page-background-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+.unavailableMessage {
+  font-size: var(--page-validation-font-size);
+  font-weight: bold;
+  color: red;
+}
+/* .checkoutContainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+  } */
+.paymentSection {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  flex-direction: column;
+}
+
+.paymentScanner {
+  text-align: center;
+  flex: 1;
+}
+
+.scannerImage {
+  width: 200px; /* Adjust the size as needed */
+  height: auto;
+  margin-top: 10px;
+}
+
+.bankDetails {
+  flex: 1;
+  margin-left: 20px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.bankDetails h3 {
+  margin-bottom: 10px;
+}
+.toggleButton {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #ccc;
+}
+.bankDetails p {
+  margin: 5px 0;
+}
+.addressListContainer {
+  margin: 10px 0 5px;
+}
+/**
+ * Added by - Ashlekh on 21-11-2024
+ * Reason - To apply css
+ */
+.primaryRadioContainer {
+  display: flex;
+  justify-content: start;
+}
+/**
+ * Added by - Ashlekh on 21-11-2024
+ * Reason - To apply css
+ */
+.primaryRadio {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  /**Code commented by Unnati on 30-10-2024
+  *Reason-Added width
+  */
+  /* width: 30%; */
+  /**End of code modification by Unnati on 30-10-2024
+  *Reason-Added width
+  */
+}
+/**Code added by Unnati on 30-10-2024
+*Reason-Added modal heading
+/
+.modalHeading{
+  font-size: var(--page-title-font-size);
+}
+/**End of code addition by Unnati on 30-10-2024
+*Reason-Added modal heading
+/
+ /**Code added by Unnati on 26-10-2024
+  *Reason-Added css 
+  */
+.primaryRadioShipping {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+/*End of code addition by Unnati on 26-10-2024
+  *Reason-Added css 
+  */
+.checkoutColumn {
+  -webkit-transition: box-shadow 0.5s;
+  -moz-transition: box-shadow 0.5s;
+  -ms-transition: box-shadow 0.5s;
+  transition: box-shadow 0.5s;
+  background: #fff;
+  box-shadow: 0 1px 1px 1px rgba(0, 0, 0, 0.15);
+  margin: 3px 4px 10px;
+  padding: 12px 10px;
+}
+/**Code added by Unnati on 07-10-2024
+*Reason-added css for expand and collapse
+*/
+.formContent {
+  overflow: hidden;
+  height: 0;
+  transition: height 0.3s ease-in-out;
+}
+
+.formContent.expanded {
+  height: auto;
+}
+
+.formContent.collapsed {
+  height: 0;
+}
+/**End of code addition by Unnati on 07-10-2024
+*Reason-added css for expand and collapse
+*/
+.AddAddress {
+  display: flex;
+  gap: 5px;
+  padding: 4px;
+  align-content: center;
+  align-items: flex-end;
+  justify-content: flex-end;
+  background-color: #589723;
+  color: white;
+  border-radius: 5px;
+}
+.heading {
+  display: flex;
+  justify-content: space-between;
+}
+.addIcon {
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.checkoutColumn:hover {
+  box-shadow: 1px 1px 1px 1px lightblue;
+}
+
+.checkoutColumnShippingMethod .CheckOutBox {
+  -webkit-transition: box-shadow 0.5s;
+  -moz-transition: box-shadow 0.5s;
+  -ms-transition: box-shadow 0.5s;
+  transition: box-shadow 0.5s;
+  background: #fff;
+  box-shadow: 0 1px 1px 1px rgba(0, 0, 0, 0.15);
+  margin: 7px 9px 32px;
+  padding: 24px 12px;
+}
+.checkoutColumnShippingMethod .CheckOutBox:hover {
+  box-shadow: 1px 1px 1px 1px lightblue;
+}
+.shippingForm {
+  /* display: flex; */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  /* gap: 20px; */
+  /* padding: 20px;
+  padding-top: 28px;
+  padding-bottom: 20px; */
+}
+.addressInfo {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  font-size: var(--page-content-font-size);
+}
+.address {
+  font-size: var(--page-content-font-size);
+}
+/**
+ * Added by - Ashlekh on 21-11-2024
+ * Reason - To apply css
+ */
+.viewMoreContainer {
+  display: flex;
+  justify-content: end;
+}
+/**
+ * End of code - Ashlekh on 21-11-2024
+ * Reason - To apply css
+ */
+.viewMore {
+  color: rgb(43, 43, 136);
+  text-align: right;
+  text-decoration: underline;
+  font-size: var(--page-content-subTitle-font-size);
+  /**Code added by Unnati on 30-10-2024
+  *Reason-Added cursor pointer
+  */
+  cursor: pointer;
+  /**End of code addition by Unnati on 30-10-2024
+  *Reason-Added cursor pointer
+  */
+}
+.shippingForm label {
+  /* margin: 10px 0 5px; */
+  font-size: var(--page-content-font-size);
+}
+.AddAddressText {
+  font-size: var(--page-content-font-size) !important;
+}
+.text {
+  font-size: var(--page-content-subTitle-font-size);
+}
+
+.primaryLabel {
+  font-weight: bold;
+  color: green;
+}
+
+.shippingForm input
+   /* select  */ {
+  font-family: var(--page-font-family);
+  height: 35px;
+  font-size: 13px;
+  border: 1px solid #ddd;
+  line-height: 1.66;
+  background-color: #fff;
+  border-radius: 3px;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  outline: none;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+.dropdownOptions {
+  font-family: var(--page-font-family);
+  height: 35px;
+  font-size: 13px;
+  border: 1px solid #ddd;
+  line-height: 1.66;
+  background-color: #fff;
+  border-radius: 3px;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  outline: none;
+}
+
+/* Added by jhamman on 18-10-2024
+Reason - added css for country so it look like disable*/
+.countrydropdownOptions {
+  font-family: var(--page-font-family);
+  height: 35px;
+  font-size: 13px;
+  line-height: 1.66;
+  border-radius: 3px;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  outline: none;
+  background-color: #f2f2f2;
+  color: grey;
+  border: 1px solid #ccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+/* End of addition by jhamman on 18-10-2024
+Reason - added css for country so it look like disable*/
+
+.order-summary p {
+  margin: 10px 0;
+}
+/* .placeOrderbutton{
+    background-color: #ff2d37;
+  } */
+.discountbutton,
+.placeOrderButton {
+  display: block;
+  /* Code changed by - Ashlekh on 24-10-2024
+  Reason - To style Proceed to payment button */
+  /* width: 100px; */
+  /**
+   * Code changed by - Ashlekh on 11-01-2025
+   * Reason - To increase the width of the "Proceed to Payment" button (it was being displayed on two lines).
+   */
+  /* width: 20%; */
+  width: 25%;
+  /**
+   * End of code - Ashlekh on 11-01-2025
+   * Reason - To increase the width of the "Proceed to Payment" button (it was being displayed on two lines).
+   */
+  border-radius: 8px;
+  /* End of code - Ashlekh on 24-10-2024
+  Reason - To style Proceed to payment button */
+  padding: 10px;
+  margin-top: 10px;
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  border: none;
+  cursor: pointer;
+}
+/**Code added by Unnati on 28-11-2024
+*Reason-Added css 
+*/
+.placeOrderButton:hover {
+  background-color: var(--button-color-hover);
+  color: var(--button-font-color-hover);
+}
+/**End of code addition by Unnati on 28-11-2024
+*Reason-Added css 
+*/
+.title {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+.itemColumn {
+  width: 75%;
+}
+.formInputError {
+  font-size: 13px;
+  color: #ff2d37;
+}
+.priceColumn,
+.qtyColumn,
+.subtotalColumn {
+  display: flex;
+  width: 25%;
+  vertical-align: top;
+  font-size: var(--page-content-font-size);
+  padding-top: 5px;
+  justify-content: center;
+}
+.text {
+  padding-bottom: 5px;
+  font-size: var(--page-content-font-size);
+}
+.imageAndName {
+  height: 100%;
+  display: flex;
+  align-items: flex-start;
+}
+
+.imageAndName img {
+  margin-right: 10px;
+}
+/* .orderSummaryContainer { */
+/* height: 325px; */
+/* } */
+.row {
+  border-bottom: 1px solid #ccc;
+  color: var(--page-subTitle-font-color);
+}
+.rowContainer {
+  display: flex;
+  padding-top: 10px;
+  flex-direction: column;
+}
+.productInfo {
+  padding-top: 5px;
+  display: flex;
+  flex-direction: column;
+}
+.img {
+  width: 100px;
+  height: 100px;
+  margin-left: 16px;
+}
+.checkoutColumnOrderSummary {
+  -webkit-transition: box-shadow 0.5s;
+  -moz-transition: box-shadow 0.5s;
+  -ms-transition: box-shadow 0.5s;
+  transition: box-shadow 0.5s;
+  background: #f5f5f5;
+  box-shadow: 0 1px 1px 1px rgba(0, 0, 0, 0.15);
+  margin: 5px 6px 10px;
+  padding: 12px 10px;
+}
+.checkoutColumnOrderSummary:hover {
+  box-shadow: 1px 1px 1px 1px lightblue;
+}
+
+.orderSummary {
+  margin-top: 24px;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+/**Code added by Unnati on 17-10-2024
+*Reason-Added product count
+*/
+.productCount {
+  display: flex;
+  padding-bottom: 5px;
+  gap: 50px;
+  justify-content: center;
+}
+.productCount p {
+  font-size: var(--page-content-subTitle-font-size);
+  font-weight: 600;
+}
+.orderList {
+  display: flex;
+  justify-content: space-between;
+}
+.columnTitleOrderSummary {
+  color: var(--page-subTitle-font-color);
+  font-weight: 700;
+  padding-bottom: 5px;
+}
+.countAndTotal {
+  display: flex;
+  gap: 5px;
+  font-weight: 600;
+  /**Code added by Unnati on 21-10-2024
+  *Reason-Added color
+  */
+  color: #589723;
+  /**End of code addition by Unnati on 21-10-2024
+  *Reason-Added color
+  */
+}
+.orderList p {
+  font-size: var(--page-content-subTitle-font-size);
+}
+/**End of code addition by Unnati on 17-10-2024
+*Reason-Added product count
+*/
+
+.columnTitle {
+  color: var(--page-subTitle-font-color);
+  font-weight: 700;
+}
+.paymentCcolumnTitle {
+  padding-bottom: 18px;
+  color: var(--page-subTitle-font-color);
+  font-weight: 300;
+}
+.message {
+  padding-top: 15px;
+  font-size: 13px;
+  color: var(--page-subTitle-font-color);
+  padding-bottom: 30px;
+}
+.orderTitle {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+  color: var(--page-subTitle-font-color);
+  font-weight: 300;
+  font-size: 30px;
+}
+.strike {
+  text-decoration: line-through;
+}
+.itemContainer {
+  padding-top: 10px;
+  display: flex;
+  /* border-bottom: 1px solid #ccc; */
+  /* padding-bottom: 10px; */
+  /**
+  * Commented by - Ashish Dewangan on 12-12-2024
+  * Reason - removed fixed height which was causing visual glitch
+  */
+  /* height: 117px; */
+  /**
+  * End of comment by - Ashish Dewangan on 12-12-2024
+  * Reason - removed fixed height which was causing visual glitch
+  */
+}
+/**Code modified by Unnati on 13-10-2024
+*Reason-changed height
+*/
+.allRow {
+  height: auto;
+  max-height: 480px;
+  overflow-y: auto;
+}
+/**End of code by Unnati on 13-10-2024
+*Reason-changed height
+*/
+.singleItem {
+  min-height: 150px;
+}
+.fieldName {
+  display: flex;
+  align-items: center;
+  font-size: small;
+
+  /* Changed by jhamman on 18-10-2024
+  Reason - changed color*/
+  /* color: #686868; */
+  color: black;
+  /* End of code change by jhamman on 18-10-2024
+  Reason - changed color*/
+  font-weight: 600;
+}
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}
+.shippingSubmitButton {
+  display: block;
+
+  padding: 10px;
+  margin-top: 10px;
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  border: none;
+  cursor: pointer;
+}
+.mandatory {
+  color: #ff2d37;
+}
+.radioOptions {
+  display: flex;
+  flex-direction: column;
+}
+.Options {
+  border-top: 1px solid #ccc;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  font-size: 13px;
+}
+.cardImage {
+  -webkit-filter: grayscale(100%);
+  -webkit-transition: all 0.6s ease;
+}
+.cardIamageContainer {
+  margin-left: 40%;
+  display: flex;
+  gap: 5px;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContainer {
+  background-color: #fff;
+  padding: 20px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh;
+  border-radius: 8px;
+  position: relative;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+  overflow-y: auto;
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  /**
+   * Added by - Ashlekh on 21-11-2024
+   * Reason - To increase cross icon size
+   */
+  font-size: 30px;
+  /* transform: scale(2.0); */
+  /**
+   * End of code - Ashlekh on 21-11-2024
+   * Reason - To increase cross icon size
+   */
+}
+.discountDropdown {
+  background-color: #f9f9f9;
+  padding: 15px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+  font-family: var(--page-font-family);
+}
+
+.discountDropdown h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.dropdownContent {
+  margin-top: 10px;
+}
+
+.dicountInputBox {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.discountFieldTitle h6 {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.dicountInputField input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+.applyDiscount {
+  background-color: var(--button-color);
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.applyDiscount:hover {
+  background-color: var(--button-color-hover);
+}
+
+.summaryTotals {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 5px;
+  font-family: var(--page-font-family);
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.summaryLabel {
+  font-weight: bold;
+  color: #333;
+  font-size: var(--page-subTitle-font-size);
+}
+
+.summaryValue {
+  color: #333;
+  text-align: right;
+  /**Code added by Unnati on 17-10-2024
+  *Reason-Modified css 
+  */
+  font-weight: 600;
+  /*End of code addition by Unnati on 17-10-2024
+  *Reason-Modified css 
+  */
+  font-size: var(--page-subTitle-font-size);
+}
+
+.summaryRow:last-child {
+  border-bottom: none;
+}
+
+/**End of code addition by Unnati on 20-07-2024
+*Reason-To have css for checkout page
+*/
+/**
+ * Added by - Ashlekh on 23-10-2024
+ * Reason - To style antd modal text
+ */
+.modalText {
+  font-size: var(--modal-font-size);
+}
+/**
+ * End of code - Ashlekh on 23-10-2024
+ * Reason - To style antd modal text
+ */
+
+/**
+  * Added by - Ashlekh on 25-10-2024
+  * Reason - For styling of +/- icons
+  */
+.quantityContainer {
+  display: flex;
+  align-items: center;
+  column-gap: 8%;
+  width: 10vw;
+}
+.iconContainer {
+  font-weight: 900;
+  cursor: pointer;
+  padding: 3px 5px;
+  background-color: #f0f0f0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+/**
+   * End of code - Ashlekh on 25-10-2024
+   * Reason - For styling of +/- icons
+   */
+
+/**
+   * Added by - Ashlekh on 26-10-2024
+   * Reason - To style antd modal
+   */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modalContent {
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+  text-align: center;
+}
+.modalOverlay .modalContent .buttonYesOrNo {
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  border: none;
+  padding: 5px;
+}
+.modalOverlay .modalContent .buttonYesOrNo:hover {
+  background-color: var(--button-color-hover);
+  color: var(--button-font-color-hover);
+}
+.buttonYesOrNo {
+  background-color: var(--button-color);
+  color: var(--button-font-color);
+  border: none;
+  padding: 5px;
+}
+.buttonYesOrNo:hover {
+  background-color: var(--button-color-hover);
+  color: var(--button-font-color-hover);
+}
+/**
+   * End of code - Ashlekh on 26-10-2024
+   * Reason - To style antd modal
+   */
+/**
+ * Added by - Ashlekh on 28-10-2024
+ * Reason - To fix size and color (error message quantity)
+ */
+.errorMessage {
+  color: red;
+  font-size: var(--page-content-font-size);
+}
+/**
+ * End of code - Ashlekh on 28-10-2024
+ * Reason - To fix size and color (error message quantity)
+ */
+
+/**
+ * Added by - Ashlekh on 30-10-2024
+ * Reason - To fix size for error message
+ */
+.errorModal {
+  font-size: var(--modal-font-size);
+}
+.modalButtonContainer {
+  display: flex;
+  justify-content: center;
+  gap: 5%;
+}
+/**
+ * End of code - Ashlekh on 30-10-2024
+ * Reason - To fix size for error message
+ */
+
+/**
+ * Added by - Ashish Dewangan on 27-11-2024
+ * Reason - Applied styles for radio buttons
+ */
+.radioInput {
+  font-size: var(--page-content-font-size);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  margin-right: 20px;
+}
+.radioInputLabel {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  margin-right: 10px;
+  margin-bottom: 0px;
+}
+/**
+ * End of addition by - Ashish Dewangan on 27-11-2024
+ * Reason - Applied styles for radio buttons
+ */
+/**
+ * Added by - Ashlekh on 30-11-2024
+ * Reason - To apply css in stock validation message
+ */
+.stockValidationMessageContainer {
+  color: var(--page-validation-font-color);
+  font-size: var(--page-validation-font-size);
+}
+/**
+ * End of code - Ashlekh on 30-11-2024
+ * Reason - To apply css in stock validation message
+ */
+
+/**
+ * Added by - Ashish Dewangan on 16-12-2024
+ * Reason - Applied styles for not available text
+ */
+.notAvailableAnymoreText {
+  color: red;
+  padding-bottom: 5px;
+  font-size: var(--page-content-font-size);
+}
+/**
+ * End of addition by - Ashish Dewangan on 16-12-2024
+ * Reason - Applied styles for not available text
+ */
+
+/**
+ * Added by - Ashlekh on 07-12-2024
+ * Reason - To apply css in customization comment
+ */
+.customizationCommentContainer {
+  font-size: 10px;
+  padding-bottom: 1%;
+}
+/**
+  * End of code - Ashlekh on 07-12-2024
+  * Reason - To apply css in customization comment
+  */
+
+/* Addition by Om Shrivastava on 12-12-2024
+Reason : Add css properties in phone view */
+@media (max-width: 850px) {
+  .shippingForm {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 2%;
+  }
+  .placeOrderButton {
+    margin-left: auto;
+    margin-right: auto;
+    /**
+     * Code changed by - Ashlekh on 11-01-2025
+     * Reason - To increase the width of the "Proceed to Payment" button (it was being displayed on two lines).
+     */
+    /* width: 21%; */
+    width: 24.5%;
+    /**
+     * Code changed by - Ashlekh on 11-01-2025
+     * Reason - To increase the width of the "Proceed to Payment" button (it was being displayed on two lines).
+     */
+    margin-bottom: 1%;
+  }
+  /**
+   * Added by - Ashlekh on 24-01-2025
+   * Reason - o add width, as the +/- buttons and quantity UI get disturbed when the validation message for quantity is displayed.
+   */
+  .quantityContainer{
+    width: 25vw;
+  }
+  /**
+   * End of code - Ashlekh on 24-01-2025
+   * Reason - o add width, as the +/- buttons and quantity UI get disturbed when the validation message for quantity is displayed.
+   */
+}
+@media (max-width: 750px) {
+  .placeOrderButton {
+    width: 27%;
+  }
+}
+@media (max-width: 550px) {
+  .placeOrderButton {
+    width: 35%;
+  }
+}
+@media (max-width: 450px) {
+  .placeOrderButton {
+    width: 42%;
+  }
+}
+@media (max-width: 450px) {
+  .sidebar ul {
+    display: flex;
+    width: 80vw;
+  }
+  .orderList p {
+    font-size: 10px;
+  }
+}
+@media (max-width: 340px) {
+  .sidebar ul {
+    display: flex;
+    width: 80vw;
+  }
+}
+@media (max-width: 300px) {
+}
+/* End of addition by Om Shrivastava on 12-12-2024
+Reason : Add css properties in phone view */
