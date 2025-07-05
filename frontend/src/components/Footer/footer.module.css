@@ -278,7 +278,7 @@ background-color: var(--footer-top-background-color);
   /**Code added by Unnati on 18-10-2024
   *Reason-Added css
   */
-  background-color: #EAD94C;
+  background-color: var(--button-color);
   color: #000;
   font-weight: 500;
   font-size: var(--button-font-size);
@@ -368,7 +368,7 @@ background-color: var(--footer-top-background-color);
 .heading {
   margin-bottom: 10px;
   font-size: var(--page-content-title-font-size);
-  color: var(--header-top-color);
+  color: var(--footer-font-color);
   font-weight: 700;
   text-transform: uppercase;
   text-align: center;
@@ -376,7 +376,7 @@ background-color: var(--footer-top-background-color);
 
 .contactUsHeading {
   font-size: var(--page-content-title-font-size);
-  color: var(--header-top-color);
+  color: var(--footer-font-color);
   font-weight: 700;
   text-transform: uppercase;
   text-align: center;
@@ -385,12 +385,12 @@ background-color: var(--footer-top-background-color);
 
 .contactUscontentFooter {
   font-size: var(--page-content-title-font-size);
-  color: var(--header-top-color) !important;
+  color: var(--footer-font-color) !important;
   margin-left: 45px;
 }
 
 .contactUscontentFooter a {
-  color: var(--header-top-color);
+  color:var(--footer-font-color);
 }
 
 .contactUscontentFooter ul li {
@@ -404,11 +404,11 @@ background-color: var(--footer-top-background-color);
 
 .contentFooter {
   font-size: var(--page-content-title-font-size);
-  color: var(--header-top-color) !important;
+  color:var(--footer-font-color) !important;
 }
 
 .contentFooter a {
-  color: var(--header-top-color);
+  color: var(--footer-font-color);
 }
 .contentFooter ul li {
   width: 100%;

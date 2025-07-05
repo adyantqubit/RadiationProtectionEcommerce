@@ -3572,13 +3572,13 @@ const CheckOut = () => {
                 // End of code - Ashlekh on 11-12-2024
                 // Reason - If no item/product is present in checkout then to hide Order Summary
                 <div className={CheckOutStyles.checkoutColumn}>
-                  <div style={{ display: "flex" }}>
+                  <div style={{ display: "none" }}>
                     <h4
                       className={`${CheckOutStyles.radioInputLabel} ${CheckOutStyles.columnTitle}`}
                     >
                       Payment Option :{" "}
                     </h4>
-                    <label className={CheckOutStyles.radioInput}>
+                    {/* <label className={CheckOutStyles.radioInput}>
                       <input
                         type="radio"
                         value="stripe"
@@ -3599,7 +3599,7 @@ const CheckOut = () => {
                         }
                       />
                       PayPal
-                    </label>
+                    </label> */}
                     {/**Code added by Unnati on 14-04-2025
                     *Reason-Added a new payment option */}
                     <label className={CheckOutStyles.radioInput}>

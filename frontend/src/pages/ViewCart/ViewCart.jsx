@@ -893,9 +893,9 @@ const ViewCart = () => {
                     Reason : Add the rate field  */}
                     {/* Addition by Om Shrivastava on 02-12-2024
                      Reason : Show the customization field with their amount  */}
-                    <th className={styles.customizedColumn}>
+                    {/* <th className={styles.customizedColumn}>
                       CUSTOMIZATION AMOUNT
-                    </th>
+                    </th> */}
                     {/* End of addition by Om Shrivastava on 02-12-2024
                      Reason : Show the customization field with their amount  */}
 
@@ -1281,18 +1281,18 @@ const ViewCart = () => {
                               {/* Code changed by - Ashlekh on 20-01-2025
                               Reason - To add multiple class name */}
                               {/* <td className={styles.customizedColumn}> */}
-                              <td className={`${styles.customizedColumn} ${styles.commonColumnHeading}`}>
+                              {/* <td className={`${styles.customizedColumn} ${styles.commonColumnHeading}`}> */}
                               {/* End of code - Ashlekh on 20-01-2025
                               Reason - To add multiple class name */}
                                 {/* {calculateTotalCustomizedPrice(item) > 0 ? ( */}
-                                {item.logo == true ||
+                                {/* {item.logo == true ||
                                 item.patches == true ||
                                 item.security_batches == true ||
                                 item.embroider == true ? (
-                                  <div className={styles.price}>
+                                  <div className={styles.price}> */}
                                     {/* Addition by Om Shrivastava on 04-12-2024
                                 Reason : Show customized amounts  */}
-                                    <div>
+                                    {/* <div> */}
                                       {/*
                                        * Modified by - Ashish Dewangan on 15-12-2024
                                        * Reason - To show different labels depending on customization is available or not
@@ -1307,7 +1307,7 @@ const ViewCart = () => {
                                 {item.embroider ? item.embroider_price && item.embroider_price>0 && item.show_patches_and_embroider_on_UI==true ? <p  > Embroider / Name : ${item.embroider_price}</p> : <p className={`${styles.customizationNotAvailableAnymoreText}`}> Embroider / Name : $0</p>:null}
                                 {item.security_batches ? item.security_batches_price && item.security_batches_price>0 && item.show_patches_and_embroider_on_UI==true ? <p  > Security id : ${item.security_batches_price}</p> : <p className={`${styles.customizationNotAvailableAnymoreText}`}> Security id : $0</p>:null} */}
 
-                                      {item.logo ? (
+                                      {/* {item.logo ? (
                                         item.logo_price &&
                                         item.logo_price > 0 &&
                                         item.show_patches_and_embroider_on_UI ==
@@ -1362,22 +1362,22 @@ const ViewCart = () => {
                                             Patches / Batches : $0
                                           </p>
                                         )
-                                      ) : null}
+                                      ) : null} */}
 
-                                      {item.embroider ? (
+                                      {/* {item.embroider ? (
                                         item.embroider_price &&
                                         item.embroider_price > 0 &&
                                         item.show_patches_and_embroider_on_UI ==
                                           true ? (
                                           <p>
-                                            {" "}
+                                            {" "} */}
                                             {/* Code changed by - Ashlekh on 18-12-2024
                                             Reason - To change name */}
                                             {/* Embroider / Name : $ */}
-                                            Embroider: $
+                                            {/* Embroider: $ */}
                                             {/* End of code - Ashlekh on 18-12-2024
                                             Reason - To change name */}
-                                            {item.embroider_price}
+                                            {/* {item.embroider_price}
                                           </p>
                                         ) : item.embroider_price &&
                                           item.embroider_price > 0 &&
@@ -1386,31 +1386,31 @@ const ViewCart = () => {
                                           <p
                                             className={`${styles.customizationNotAvailableAnymoreText}`}
                                           >
-                                            {" "}
+                                            {" "} */}
                                             {/* Code changed by - Ashlekh on 18-12-2024
                                             Reason - To change name */}
                                             {/* Embroider / Name : $ */}
-                                            Embroider: $
+                                            {/* Embroider: $ */}
                                             {/* End of code - Ashlekh on 18-12-2024
                                             Reason - To change name */}
-                                            {item.embroider_price}
+                                            {/* {item.embroider_price}
                                           </p>
                                         ) : (
                                           <p
                                             className={`${styles.customizationNotAvailableAnymoreText}`}
                                           >
-                                            {" "}
+                                            {" "} */}
                                             {/* Code changed by - Ashlekh on 18-12-2024
                                             Reason - To change name */}
                                             {/* Embroider / Name : $0 */}
-                                            Embroider: $0
+                                            {/* Embroider: $0 */}
                                             {/* End of code - Ashlekh on 18-12-2024
                                             Reason - To change name */}
-                                          </p>
+                                          {/* </p>
                                         )
-                                      ) : null}
+                                      ) : null} */}
 
-                                      {item.security_batches ? (
+                                      {/* {item.security_batches ? (
                                         item.security_batches_price &&
                                         item.security_batches_price > 0 &&
                                         item.show_patches_and_embroider_on_UI ==
@@ -1439,19 +1439,19 @@ const ViewCart = () => {
                                             Security id : $0
                                           </p>
                                         )
-                                      ) : null}
+                                      ) : null} */}
 
                                       {/*
                                        * End of modification by - Ashish Dewangan on 15-12-2024
                                        * Reason - To show different labels depending on customization is available or not
                                        */}
-                                    </div>
+                                    {/* </div> */}
                                     {/* End of addition by Om Shrivastava on 04-12-2024
                                 Reason : Show customized amounts  */}
                                     {/* Modified by - Ashish Dewangan on 15-12-2024
                                      * Reason - To show total customization amount only if user's selected customization are available */}
                                     {/* Total Amount : ${calculateTotalCustomizedPrice(item)}</div> */}
-                                    {item.show_patches_and_embroider_on_UI !=
+                                    {/* {item.show_patches_and_embroider_on_UI !=
                                       true ||
                                     (item.logo &&
                                       (!item.logo_price ||
@@ -1472,12 +1472,11 @@ const ViewCart = () => {
                                       </div>
                                     )}
                                   </div>
-                                ) : (
-                                  /* End of modification by - Ashish Dewangan on 15-12-2024
-                                   * Reason - To show total customization amount only if user's selected customization are available */
-                                  <div>----</div>
+                                ) : ( */}
+                                  
+                                  {/* <div>----</div>
                                 )}
-                              </td>
+                              </td> */}
                               {/* End of addition by Om Shrivastava on 02-12-2024
                               Reason : Add customized amount  */}
                               {/* Code changed by - Ashlekh on 20-01-2025

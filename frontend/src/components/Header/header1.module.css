@@ -394,7 +394,7 @@ background: radial-gradient(circle, rgba(28,89,47,1) 27%, rgba(43,54,43,1) 100%)
   */
 
   /* background-color: var(--cart-badge-col); */
-  background-color: #ead94c;
+  background-color: var(--button-color);
   color: var(--button-font-color);
   /**End of code modification by Unnati on 13-10-2024
   *Reason-Changed button color
@@ -514,7 +514,7 @@ Reason - Added css to handle image and offer logo*/
   width: 25px;
   left: 0px;
   top: 0px;
-  background-color: #ead94c;
+  background-color: var(--button-color);
   z-index: 2;
 }
 
@@ -916,7 +916,7 @@ Reason - Added css to handle image and offer logo*/
   /**Code modified by Unnati on 13-10-2024
   *Reason-Changed button color
   */
-  background-color: #ead94c;
+  background-color: var(--button-color);
   border: none;
   cursor: pointer;
   padding: 0 10px;
@@ -1436,14 +1436,14 @@ Reason - div is adding additional css to all div*/
 .viewCartButton,
 .checkoutButton,
 .removeButton {
-  background-color: #ead94c;
+  background-color: var(--button-color);
   border: none;
   margin-right: 8%;
   /* height: 38px; */
   /* padding-left: 10px;
   padding-right: 10px; */
   padding: 0.5rem 1rem;
-  color: var(--header-text-color);
+  color: var(--button-font-color);
   border-radius: 4px;
 }
 /**Code modified by Unnati on 13-10-2024

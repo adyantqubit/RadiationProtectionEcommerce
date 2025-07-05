@@ -32,7 +32,7 @@ background: radial-gradient(circle, rgba(28,89,47,1) 27%, rgba(43,54,43,1) 100%)
     font-weight: 500;
 
     & .listItems > a {
-      color: black;
+      color: var(--header-font-color);
 
       &:hover {
         color: black;
